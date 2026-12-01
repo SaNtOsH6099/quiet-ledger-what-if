@@ -1,0 +1,161 @@
+{
+ "unit": "Unit 5",
+ "title": "Risk Management",
+ "slides": [
+  {
+   "id": "01",
+   "kicker": "UNIT 5  •  RISK MANAGEMENT",
+   "title": "Unit 5 — Risk Management and Uncertainty",
+   "blocks": [
+    {
+     "text": "This video covers Sections 23 and 24 of the notes.",
+     "type": "para"
+    },
+    {
+     "items": [
+      "Risk management — what risk is, its objectives, types, handling and process",
+      "Uncertainty — what it means"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Unit 5. Risk Management. This video covers Sections 23 and 24 of the notes. Risk management, what risk is, its objectives, types, handling and process. Uncertainty, what it means."
+  },
+  {
+   "id": "02",
+   "kicker": "UNIT 5  •  SECTION 23  •  RISK MANAGEMENT",
+   "title": "Risk Management",
+   "blocks": [
+    {
+     "text": "Risk refers to the possibility of loss, damage and failure due to an uncertain future event. It affects the achievement of business objectives.",
+     "type": "para"
+    },
+    {
+     "text": "Example: loss due to fire, theft, market changes and competition.",
+     "type": "example"
+    }
+   ],
+   "narration": "Section 23. Risk Management. Risk refers to the possibility of loss, damage and failure due to an uncertain future event. It affects the achievement of business objectives. Example: loss due to fire, theft, market changes and competition."
+  },
+  {
+   "id": "03",
+   "kicker": "UNIT 5  •  SECTION 23  •  RISK MANAGEMENT",
+   "title": "Objectives of Risk Management — 10",
+   "blocks": [
+    {
+     "type": "twocol",
+     "left": [
+      "1. Identify risk",
+      "2. Reduce losses",
+      "3. Protect assets",
+      "4. Ensure safety",
+      "5. Increase profit"
+     ],
+     "right": [
+      "6. Better decision",
+      "7. Business continuity",
+      "8. Reduce uncertainty",
+      "9. Improve efficiency",
+      "10. Achieve goals"
+     ]
+    }
+   ],
+   "narration": "The objectives of risk management are ten. First, identify risk. Second, reduce losses. Third, protect assets. Fourth, ensure safety. Fifth, increase profit. Sixth, better decision. Seventh, business continuity. Eighth, reduce uncertainty. Ninth, improve efficiency. Tenth, achieve goals."
+  },
+  {
+   "id": "04",
+   "kicker": "UNIT 5  •  SECTION 23  •  RISK MANAGEMENT",
+   "title": "Types of Risk — 10",
+   "blocks": [
+    {
+     "type": "twocol",
+     "left": [
+      "1. Financial risk",
+      "2. Environmental risk",
+      "3. Political risk",
+      "4. Legal risk",
+      "5. Strategic risk"
+     ],
+     "right": [
+      "6. Business risk",
+      "7. Credit risk",
+      "8. Technology risk",
+      "9. Market risk",
+      "10. Reputational risk"
+     ]
+    }
+   ],
+   "narration": "The types of risk are ten. First, financial risk. Second, environmental risk. Third, political risk. Fourth, legal risk. Fifth, strategic risk. Sixth, business risk. Seventh, credit risk. Eighth, technology risk. Ninth, market risk. Tenth, reputational risk."
+  },
+  {
+   "id": "05",
+   "kicker": "UNIT 5  •  SECTION 23  •  RISK MANAGEMENT",
+   "title": "Ways to Handle Risk — 6",
+   "blocks": [
+    {
+     "items": [
+      "1. Risk avoidance",
+      "2. Risk reduction",
+      "3. Risk transfer",
+      "4. Risk retention",
+      "5. Risk sharing",
+      "6. Risk diversification"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The ways to handle risk are six. First, risk avoidance. Second, risk reduction. Third, risk transfer. Fourth, risk retention. Fifth, risk sharing. Sixth, risk diversification."
+  },
+  {
+   "id": "06",
+   "kicker": "UNIT 5  •  SECTION 23  •  RISK MANAGEMENT",
+   "title": "Process of Risk Management — 6",
+   "blocks": [
+    {
+     "items": [
+      "1. Risk identification",
+      "2. Risk analysis",
+      "3. Risk evaluation",
+      "4. Risk treatment",
+      "5. Risk implementation",
+      "6. Risk monitoring and review"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The process of risk management has six steps. First, risk identification. Second, risk analysis. Third, risk evaluation. Fourth, risk treatment. Fifth, risk implementation. Sixth, risk monitoring and review."
+  },
+  {
+   "id": "07",
+   "kicker": "UNIT 5  •  SECTION 24  •  UNCERTAINTY",
+   "title": "Uncertainty",
+   "blocks": [
+    {
+     "text": "Uncertainty refers to a situation in which the future outcome of an event cannot be predicted due to lack of proper information.",
+     "type": "para"
+    },
+    {
+     "text": "It means a situation when a person or a business does not know what will happen in a future event. A future event and its results are unknown, and it is difficult to predict them.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 24. Uncertainty. Uncertainty refers to a situation in which the future outcome of an event cannot be predicted due to lack of proper information. Uncertainty means a situation when a person or a business does not know what will happen in a future event. A future event and its results are unknown, and it is difficult to predict them."
+  },
+  {
+   "id": "08",
+   "kicker": "UNIT 5  •  SECTION 24  •  UNCERTAINTY",
+   "title": "Uncertainty — Examples",
+   "blocks": [
+    {
+     "text": "Example: a company does not know whether the price will increase or decrease next year. That is known as uncertainty.",
+     "type": "example"
+    },
+    {
+     "text": "Example: changes in customer demand, government policies and economic conditions.",
+     "type": "example"
+    }
+   ],
+   "narration": "Example: a company does not know whether the price will increase or decrease next year. That is known as uncertainty. Example: changes in customer demand, government policies and economic conditions."
+  }
+ ]
+}
