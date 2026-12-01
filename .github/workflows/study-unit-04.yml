@@ -1,0 +1,20 @@
+name: Study Management Unit 04 render
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Assemble video with audio
+        working-directory: study-management-videos/unit-04
+        run: |
+          ffmpeg -y -f concat -safe 0 -i concat.txt -i audio.mp3 -vf "fps=30,format=yuv420p" -c:v libx264 -preset veryfast -crf 20 -c:a aac -shortest -movflags +faststart unit-04-video.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 unit-04-video.mp4
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit04-video
+          path: study-management-videos/unit-04/unit-04-video.mp4
