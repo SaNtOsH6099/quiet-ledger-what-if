@@ -1,0 +1,15 @@
+file 'slides/slide1.png'
+duration 22.32
+file 'slides/slide2.png'
+duration 25.752
+file 'slides/slide3.png'
+duration 22.632
+file 'slides/slide4.png'
+duration 18.72
+file 'slides/slide5.png'
+duration 19.92
+file 'slides/slide6.png'
+duration 17.4
+file 'slides/slide7.png'
+duration 22.48
+file 'slides/slide7.png'
