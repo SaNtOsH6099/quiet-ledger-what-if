@@ -1,0 +1,235 @@
+{
+ "unit": "Unit 4",
+ "title": "Strategy Implementation",
+ "slides": [
+  {
+   "id": "01",
+   "kicker": "UNIT 4  •  STRATEGY IMPLEMENTATION",
+   "title": "Unit 4 — Strategy Implementation",
+   "blocks": [
+    {
+     "text": "This video covers Sections 19 to 22 of the notes.",
+     "type": "para"
+    },
+    {
+     "items": [
+      "Strategy implementation",
+      "Zero base budgeting",
+      "Performance based budgeting",
+      "Break-even analysis"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Unit 4. Strategy Implementation. This video covers Sections 19 to 22 of the notes. Strategy implementation. Zero base budgeting. Performance based budgeting. Break-even analysis."
+  },
+  {
+   "id": "02",
+   "kicker": "UNIT 4  •  SECTION 19  •  STRATEGY IMPLEMENTATION",
+   "title": "Strategy Implementation",
+   "blocks": [
+    {
+     "text": "Strategic implementation is the process of developing a strategy or a strategy plan into action, so that the organisation can achieve its goals and objectives.",
+     "type": "para"
+    },
+    {
+     "text": "In other words, it is the process of converting a strategy plan into actual action or results.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 19. Strategy Implementation. Strategic implementation is a process of developing strategies or a strategy plan into action so that the organisation can achieve goals and objectives. Strategic implementation is a process of converting a strategy plan into actual action or results."
+  },
+  {
+   "id": "03",
+   "kicker": "UNIT 4  •  SECTION 19  •  STRATEGY IMPLEMENTATION",
+   "title": "Steps of Strategy Implementation — 7",
+   "blocks": [
+    {
+     "items": [
+      "1. Strategic plan",
+      "2. Setting objectives",
+      "3. Allocate resources",
+      "4. Assign responsibility",
+      "5. Take action",
+      "6. Monitor performance",
+      "7. Goal achievement"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The steps are seven. First, strategic plan. Second, setting objectives. Third, allocate resources. Fourth, assign responsibility. Fifth, take action. Sixth, monitor performance. Seventh, goal achievement."
+  },
+  {
+   "id": "04",
+   "kicker": "UNIT 4  •  SECTION 20  •  ZERO BASE BUDGETING",
+   "title": "Zero Base Budgeting",
+   "blocks": [
+    {
+     "text": "Zero base budgeting is a budgeting system in which budgeting starts from zero, and every expense must be justified before money is allocated.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 20. Zero Base Budgeting. Zero Base budgeting is a budgeting system in which budgeting starts from zero, and all the expenses must be justified before money is allocated."
+  },
+  {
+   "id": "05",
+   "kicker": "UNIT 4  •  SECTION 20  •  ZERO BASE BUDGETING",
+   "title": "Features of Zero Base Budgeting — 8",
+   "blocks": [
+    {
+     "items": [
+      "1. It always starts from zero",
+      "2. Cost justification",
+      "3. Allocation of resources",
+      "4. Decision making",
+      "5. Reduce cost and cost control",
+      "6. Departmental planning",
+      "7. Performance evaluation",
+      "8. Avoid unnecessary expenditure"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The features are eight. First, it always starts from zero. Second, cost justification. Third, allocate resources. Fourth, decision making. Fifth, reduce cost and cost control. Sixth, departmental planning. Seventh, performance evaluation. Eighth, avoid unnecessary expenditure."
+  },
+  {
+   "id": "06",
+   "kicker": "UNIT 4  •  SECTION 20  •  ZERO BASE BUDGETING",
+   "title": "Process of Zero Base Budgeting — 7",
+   "blocks": [
+    {
+     "items": [
+      "1. Set objectives",
+      "2. Identify activities",
+      "3. Prepare decision package",
+      "4. Rank activities",
+      "5. Evaluate activities",
+      "6. Allocate resources",
+      "7. Final budget"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The process has seven steps. First, set objectives. Second, identify activities. Third, prepare decision package. Fourth, rank activities. Fifth, evaluate activities. Sixth, allocate resources. Seventh, final budget."
+  },
+  {
+   "id": "07",
+   "kicker": "UNIT 4  •  SECTION 20  •  ZERO BASE BUDGETING",
+   "title": "Advantages of Zero Base Budgeting — 6",
+   "blocks": [
+    {
+     "items": [
+      "1. Reduces unnecessary expenses",
+      "2. Improves resource allocation",
+      "3. Helps in cost control",
+      "4. Encourages efficient working",
+      "5. Makes departments more accountable",
+      "6. Improves managerial decision making"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The advantages of zero base budgeting are six. First, reduce unnecessary expenses. Second, improves resource allocation. Third, help in cost control. Fourth, encourage efficient working. Fifth, make departments more accountable. Sixth, improve managerial decision making."
+  },
+  {
+   "id": "08",
+   "kicker": "UNIT 4  •  SECTION 21  •  PERFORMANCE BASED BUDGETING",
+   "title": "Performance Based Budgeting",
+   "blocks": [
+    {
+     "text": "Performance budgeting is a budgeting system which focuses on all the activities, results and performance, rather than only on expenditure. It shows how much money is spent and what results are achieved from that money.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 21. Performance Based Budgeting. Performance Budgeting is a budgeting system which focuses on the activities, result and performance, rather than only on expenditure. It shows how much money is spent and what results are achieved from that money."
+  },
+  {
+   "id": "09",
+   "kicker": "UNIT 4  •  SECTION 21  •  PERFORMANCE BASED BUDGETING",
+   "title": "Features of Performance Based Budgeting — 7",
+   "blocks": [
+    {
+     "items": [
+      "1. It is goal oriented",
+      "2. It is result oriented",
+      "3. Better utilisation of resources",
+      "4. Improves accountability",
+      "5. Helps in evaluation",
+      "6. Planning",
+      "7. It is performance based"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The features are seven. First, it is goal oriented. Second, it is result oriented. Third, better utilisation of resources. Fourth, improves accountability. Fifth, helps in evaluation. Sixth, planning. Seventh, it is performance based."
+  },
+  {
+   "id": "10",
+   "kicker": "UNIT 4  •  SECTION 21  •  PERFORMANCE BASED BUDGETING",
+   "title": "Process of Performance Based Budgeting — 7",
+   "blocks": [
+    {
+     "items": [
+      "1. Setting objectives",
+      "2. Identification of activities",
+      "3. Allocation of funds",
+      "4. Fixing performance standards",
+      "5. Implementation",
+      "6. Performance management",
+      "7. Evaluation and corrective action"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The process has seven steps. First, setting objectives. Second, identification of activities. Third, allocation of funds. Fourth, fixing performance standards. Fifth, implementation. Sixth, performance management. Seventh, evaluation and corrective action."
+  },
+  {
+   "id": "11",
+   "kicker": "UNIT 4  •  SECTION 21  •  PERFORMANCE BASED BUDGETING",
+   "title": "Advantages of Performance Based Budgeting — 6",
+   "blocks": [
+    {
+     "items": [
+      "1. Focus on the results",
+      "2. Improve efficiency",
+      "3. Helps the manager",
+      "4. Provides better control",
+      "5. Improves resource utilisation",
+      "6. Helps management take corrective action"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The advantages are six. First, focus on the results. Second, improve efficiency. Third, helps the manager. Fourth, provides better control. Fifth, improves resource utilisation. Sixth, helps management to take corrective action."
+  },
+  {
+   "id": "12",
+   "kicker": "UNIT 4  •  SECTION 21  •  PERFORMANCE BASED BUDGETING",
+   "title": "Disadvantages of Performance Based Budgeting — 4",
+   "blocks": [
+    {
+     "items": [
+      "1. Difficult to measure some results",
+      "2. Time consuming",
+      "3. Requires trained employees",
+      "4. Performance may be affected by external factors"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "The disadvantages are four. First, difficult to measure some results. Second, time consuming. Third, required trained employees. Fourth, performance may be affected by external factors."
+  },
+  {
+   "id": "13",
+   "kicker": "UNIT 4  •  SECTION 22  •  BREAK-EVEN ANALYSIS",
+   "title": "Break-even Analysis",
+   "blocks": [
+    {
+     "text": "In the notes, Break-even Analysis is given only as a heading. No details are given under it.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 22. Break-even Analysis. In the notes, Break-even Analysis is given only as a heading. No details are given under it."
+  }
+ ]
+}
