@@ -1,0 +1,9 @@
+file 'slides/S19_ManimCE_v0.22.1.png'
+duration 36.026
+file 'slides/S20_ManimCE_v0.22.1.png'
+duration 61.322
+file 'slides/S21_ManimCE_v0.22.1.png'
+duration 80.868
+file 'slides/S22_ManimCE_v0.22.1.png'
+duration 45.608
+file 'slides/S22_ManimCE_v0.22.1.png'
