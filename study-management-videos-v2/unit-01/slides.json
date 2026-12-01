@@ -1,0 +1,553 @@
+{
+ "slides": [
+  {
+   "blocks": [
+    {
+     "text": "This video covers Sections 1 to 14 of the notes.",
+     "type": "para"
+    },
+    {
+     "items": [
+      "What strategy is, and what strategic management is",
+      "The process of strategic management and its importance",
+      "Strategic intent — vision, mission and objectives",
+      "Levels of strategic management",
+      "Business environment, SWOT analysis and Porter's Five Forces",
+      "Limitations of Porter's Five Forces, and value chain analysis"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "01",
+   "kicker": "UNIT 1  •  STRATEGIC MANAGEMENT",
+   "narration": "Unit 1. Strategic Management. This video covers Sections 1 to 14 of the notes. What strategy is, and what strategic management is. The process of strategic management and its importance. Strategic intent, vision, mission and objectives. Levels of strategic management. Business environment, SWOT analysis and Porter's Five Forces. Limitations of Porter's Five Forces, and value chain analysis.",
+   "title": "Unit 1 — Strategic Management"
+  },
+  {
+   "blocks": [
+    {
+     "text": "The term 'strategy' is derived from the Greek word Strategos, which means generalship, or the art of a general.",
+     "type": "para"
+    },
+    {
+     "text": "The word strategy entered the field of management from the military services, where it refers to applying the forces against an enemy to win a war.",
+     "type": "para"
+    },
+    {
+     "text": "Strategy is a long-term plan of action designed by an organisation to achieve its objectives and gain a competitive advantage. It is a plan that explains what the organisation has to achieve, and how to achieve it.",
+     "type": "para"
+    }
+   ],
+   "id": "02",
+   "kicker": "UNIT 1  •  SECTION 1  •  WHAT IS STRATEGY",
+   "narration": "Section 1. What is Strategy. The term strategy is derived from the Greek word Strategos, which means generalship, or the art of a general. The word strategy entered the field of management from the military services, where it refers to applying the forces against an enemy to win a war. Strategy is a long-term plan of action designed by an organisation to achieve its objectives and gain a competitive advantage. It is a plan that explains what the organisation has to achieve, and how to achieve it.",
+   "title": "What is Strategy"
+  },
+  {
+   "blocks": [
+    {
+     "items": [
+      "Future oriented",
+      "Focus on long-term goals",
+      "Helps in decision making",
+      "Planning",
+      "Helps in achieving organisation goals and objectives",
+      "Better use of resources",
+      "Considers both internal and external environment",
+      "Helps in facing competition"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "03",
+   "kicker": "UNIT 1  •  SECTION 1  •  WHAT IS STRATEGY",
+   "narration": "Features of Strategy. There are eight features. First, future oriented. Second, focus on long-term goals. Third, helps in decision making. Fourth, planning. Fifth, helps in achieving organisation goals and objectives. Sixth, better use of resources. Seventh, it considers both internal and external environment. Eighth, it helps in facing competition.",
+   "title": "Features of Strategy — 8"
+  },
+  {
+   "blocks": [
+    {
+     "text": "Strategic management is a dynamic process of formulating, implementing, evaluating and controlling strategy to realise the organisation's strategic intent and to achieve its long-term goals and objectives.",
+     "type": "para"
+    },
+    {
+     "text": "It has four parts:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "Formulation — developing the strategy",
+      "Implementation — putting the strategy into action",
+      "Evaluation — checking whether the strategy is working",
+      "Control — taking corrective action where needed"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "04",
+   "kicker": "UNIT 1  •  SECTION 2  •  STRATEGIC MANAGEMENT",
+   "narration": "Section 2. What is Strategic Management. Strategic management is a dynamic process of formulating, implementing, evaluating and controlling strategy to realise the organisation's strategic intent and to achieve its long-term goals and objectives. It has four parts. First, formulation, developing the strategy. Second, implementation, putting the strategy into action. Third, evaluation, checking whether the strategy is working. Fourth, control, taking corrective action where needed.",
+   "title": "What is Strategic Management"
+  },
+  {
+   "blocks": [
+    {
+     "items": [
+      "Step 1 — Strategic Intent: vision, mission and objectives",
+      "Step 2 — Environmental Analysis: study the internal and external environment",
+      "Step 3 — Strategy Formulation: develop the strategy",
+      "Step 4 — Strategy Implementation: put the strategy into action",
+      "Step 5 — Strategy Evaluation and Control: check results and correct them"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "05",
+   "kicker": "UNIT 1  •  SECTION 3  •  PROCESS",
+   "narration": "Section 3. Process of Strategic Management. There are five steps. Step 1, Strategic Intent: vision, mission and objectives. Step 2, Environmental Analysis: study the internal and external environment. Step 3, Strategy Formulation: develop the strategy. Step 4, Strategy Implementation: put the strategy into action. Step 5, Strategy Evaluation and Control: check results and correct them.",
+   "title": "Process of Strategic Management — 5 steps"
+  },
+  {
+   "blocks": [
+    {
+     "left": [
+      "1. Helps in achieving goals",
+      "2. Provides direction",
+      "3. Helps in decision making",
+      "4. Better use of resources",
+      "5. Reduces risk"
+     ],
+     "right": [
+      "6. Creates competitive advantage",
+      "7. Deals with environmental change",
+      "8. Supports long-term growth",
+      "9. Promotes coordination",
+      "10. Improves organisation performance"
+     ],
+     "type": "twocol"
+    }
+   ],
+   "id": "06",
+   "kicker": "UNIT 1  •  SECTION 4  •  IMPORTANCE",
+   "narration": "Section 4. Importance of Strategic Management. There are ten points. First, helps in achieving goals. Second, provides direction. Third, helps in decision making. Fourth, better use of resources. Fifth, reduces risk. Sixth, creates competitive advantage. Seventh, deals with environmental change. Eighth, supports long-term growth. Ninth, promotes coordination. Tenth, improves organisation performance.",
+   "title": "Importance of Strategic Management — 10"
+  },
+  {
+   "blocks": [
+    {
+     "text": "Strategic intent refers to the vision, mission and objectives of an organisation. It defines how to achieve goals in the future and provides direction to achieve these goals and objectives.",
+     "type": "para"
+    },
+    {
+     "text": "Its four main elements are:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "1. Vision",
+      "2. Mission",
+      "3. Goals",
+      "4. Objectives"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "07",
+   "kicker": "UNIT 1  •  SECTION 5  •  STRATEGIC INTENT",
+   "narration": "Section 5. Strategic Intent. Strategic intent refers to the vision, mission and objectives of an organisation. It defines how to achieve goals in the future and provides direction to achieve these goals and objectives. Its four main elements are: first, vision. Second, mission. Third, goals. Fourth, objectives.",
+   "title": "Strategic Intent"
+  },
+  {
+   "blocks": [
+    {
+     "items": [
+      "1. Helps in providing clear direction",
+      "2. Helps in decision making",
+      "3. Helps in planning",
+      "4. Increases employee motivation",
+      "5. Promotes innovation",
+      "6. Supports business growth"
+     ],
+     "type": "list"
+    }
+   ],
+   "id": "08",
+   "kicker": "UNIT 1  •  SECTION 5  •  STRATEGIC INTENT",
+   "narration": "Importance of Strategic Intent. There are six points. First, helps in providing clear direction. Second, helps in decision making. Third, helps in planning. Fourth, increases employee motivation. Fifth, promotes innovation. Sixth, supports business growth.",
+   "title": "Importance of Strategic Intent — 6"
+  },
+  {
+   "id": "09",
+   "kicker": "UNIT 1  •  SECTION 6  •  VISION AND MISSION",
+   "title": "Vision vs Mission",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "VISION",
+       "MISSION"
+      ],
+      [
+       "Describes what the organisation wants to become in the future",
+       "Describes the main, basic purpose of the organisation — what we do and whom we serve"
+      ],
+      [
+       "Focuses on long-term goals",
+       "Focuses on current activities"
+      ],
+      [
+       "Explains what we want to become",
+       "Explains what we do"
+      ],
+      [
+       "Gives inspiration to the employees",
+       "Guides employees in their work"
+      ],
+      [
+       "Future oriented",
+       "Action oriented"
+      ],
+      [
+       "Describes a future dream",
+       "Describes the organisation's purpose"
+      ],
+      [
+       "Answers: Where do we want to go?",
+       "Answers: Why do we exist?"
+      ]
+     ]
+    }
+   ],
+   "narration": "Section 6. Difference between Vision and Mission. Vision describes what the organisation wants to become in the future. Mission describes the main, basic purpose of the organisation, what we do and whom we serve. Vision focuses on long-term goals. Mission focuses on current activities. Vision explains what we want to become. Mission explains what we do. Vision gives inspiration to the employees. Mission guides employees in their work. Vision is future oriented. Mission is action oriented. Vision describes a future dream. Mission describes the organisation's purpose. Vision answers, where do we want to go? Mission answers, why do we exist?"
+  },
+  {
+   "id": "10",
+   "kicker": "UNIT 1  •  SECTION 7  •  LEVELS",
+   "title": "Levels of Strategic Management — 3",
+   "blocks": [
+    {
+     "items": [
+      "1. Corporate level — the highest level of management, for the whole organisation",
+      "2. Business level — a particular business unit",
+      "3. Functional level — the different departments, supporting the business level"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Section 7. Levels of Strategic Management. Strategic management works at three levels. First, the corporate level, the highest level of management, for the whole organisation. Second, the business level, a particular business unit. Third, the functional level, the different departments, supporting the business level."
+  },
+  {
+   "id": "11",
+   "kicker": "UNIT 1  •  SECTION 7  •  CORPORATE LEVEL",
+   "title": "Corporate Level",
+   "blocks": [
+    {
+     "text": "The corporate level of management is the highest level of management of an organisation. It is responsible for making major decisions, setting objectives, and preparing long-term growth strategies for the overall growth of the business.",
+     "type": "para"
+    },
+    {
+     "text": "Examples: Managing Director, Chief Executive Officer, President, Board of Directors.",
+     "type": "example"
+    }
+   ],
+   "narration": "Corporate Level. The corporate level of management is the highest level of management of an organisation. It is responsible for making major decisions, setting objectives, and preparing long-term growth strategies for the overall growth of the business. Examples: Managing Director, Chief Executive Officer, President, and Board of Directors."
+  },
+  {
+   "id": "12",
+   "kicker": "UNIT 1  •  SECTION 7  •  CORPORATE LEVEL",
+   "title": "Main Features of Corporate Level — 10",
+   "blocks": [
+    {
+     "type": "twocol",
+     "left": [
+      "1. Diversification",
+      "2. Expansion",
+      "3. Setting objectives",
+      "4. Goal achievement",
+      "5. Coordination"
+     ],
+     "right": [
+      "6. Resource allocation",
+      "7. Risk management",
+      "8. Leadership",
+      "9. Performance allocation",
+      "10. Policy making"
+     ]
+    }
+   ],
+   "narration": "Main features of the corporate level. There are ten. First, diversification. Second, expansion. Third, setting objectives. Fourth, goal achievement. Fifth, coordination. Sixth, resource allocation. Seventh, risk management. Eighth, leadership. Ninth, performance allocation. Tenth, policy making."
+  },
+  {
+   "id": "13",
+   "kicker": "UNIT 1  •  SECTION 8  •  BUSINESS LEVEL",
+   "title": "Business Level",
+   "blocks": [
+    {
+     "text": "The business level of management prepares a particular business unit to achieve competitive advantage and perform better in the market.",
+     "type": "para"
+    },
+    {
+     "text": "Examples: General Manager, Business Unit Manager, Marketing Manager, Production Manager.",
+     "type": "example"
+    }
+   ],
+   "narration": "Section 8. Business Level. The business level of management prepares a particular business unit to achieve competitive advantage and perform better in the market. Examples: General Manager, Business Unit Manager, Marketing Manager, and Production Manager."
+  },
+  {
+   "id": "14",
+   "kicker": "UNIT 1  •  SECTION 8  •  BUSINESS LEVEL",
+   "title": "Main Objectives of Business Level — 8",
+   "blocks": [
+    {
+     "type": "twocol",
+     "left": [
+      "1. Cost reduction",
+      "2. Customer satisfaction",
+      "3. Product quality",
+      "4. Business strategy"
+     ],
+     "right": [
+      "5. Market analysis",
+      "6. Profitability",
+      "7. Innovation",
+      "8. Competition"
+     ]
+    }
+   ],
+   "narration": "Main objectives of the business level. There are eight. First, cost reduction. Second, customer satisfaction. Third, product quality. Fourth, business strategy. Fifth, market analysis. Sixth, profitability. Seventh, innovation. Eighth, competition."
+  },
+  {
+   "id": "15",
+   "kicker": "UNIT 1  •  SECTION 9  •  FUNCTIONAL LEVEL",
+   "title": "Functional Level",
+   "blocks": [
+    {
+     "text": "The functional level of strategy is prepared for the different departments of an organisation to support the business level of strategy and achieve the organisation's goals.",
+     "type": "para"
+    },
+    {
+     "text": "Examples: Human Resource Manager, Production Manager, Marketing Manager, Finance Manager.",
+     "type": "example"
+    }
+   ],
+   "narration": "Section 9. Functional Level. The functional level of strategy is prepared for the different departments of an organisation to support the business level of strategy and achieve the organisation's goals. Examples: Human Resource Manager, Production Manager, Marketing Manager, and Finance Manager."
+  },
+  {
+   "id": "16",
+   "kicker": "UNIT 1  •  SECTION 9  •  FUNCTIONAL LEVEL",
+   "title": "Main Features of Functional Level — 8",
+   "blocks": [
+    {
+     "type": "twocol",
+     "left": [
+      "1. Departmental planning",
+      "2. Marketing strategy",
+      "3. Financial management",
+      "4. Human resource management"
+     ],
+     "right": [
+      "5. Production management",
+      "6. Coordination",
+      "7. Efficiency",
+      "8. Research and development"
+     ]
+    }
+   ],
+   "narration": "Main features of the functional level. There are eight. First, departmental planning. Second, marketing strategy. Third, financial management. Fourth, human resource management. Fifth, production management. Sixth, coordination. Seventh, efficiency. Eighth, research and development."
+  },
+  {
+   "id": "17",
+   "kicker": "UNIT 1  •  SECTION 10  •  BUSINESS ENVIRONMENT",
+   "title": "Business Environment",
+   "blocks": [
+    {
+     "text": "Business environment refers to all the internal and external factors that influence the organisation's decisions, performance, growth and survival. It creates opportunities and threats, and can affect the whole achievement of the organisation's objectives.",
+     "type": "para"
+    },
+    {
+     "text": "Examples: competitors, customers, government.",
+     "type": "example"
+    }
+   ],
+   "narration": "Section 10. Business Environment. Business environment refers to all the internal and external factors that influence the organisation's decisions, performance, growth and survival. It creates opportunities and threats, and can affect the whole achievement of the organisation's objectives. Examples: competitors, customers, and government."
+  },
+  {
+   "id": "18",
+   "kicker": "UNIT 1  •  SECTION 10  •  BUSINESS ENVIRONMENT",
+   "title": "Characteristics of Business Environment — 6",
+   "blocks": [
+    {
+     "text": "Its characteristics are:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "1. It is dynamic in nature",
+      "2. It is complex",
+      "3. It is interrelated",
+      "4. It is both external and internal factors",
+      "5. It is opportunities and threats",
+      "6. It is uncertainty"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Its characteristics are six. First, it is dynamic in nature. Second, it is complex. Third, it is interrelated. Fourth, it is both external and internal factors. Fifth, it is opportunities and threats. Sixth, it is uncertainty."
+  },
+  {
+   "id": "19",
+   "kicker": "UNIT 1  •  SECTION 11  •  SWOT ANALYSIS",
+   "title": "SWOT Analysis — Strength and Weakness",
+   "blocks": [
+    {
+     "text": "SWOT analysis is a technique and a tool of strategic management used to analyse and identify the internal strengths and weaknesses and the external opportunities and threats of an organisation, to make better decisions.",
+     "type": "para"
+    },
+    {
+     "text": "Strength is an internal positive factor. Examples: good quality product, brand image, skilled employees, good services, strong financial position.",
+     "type": "para"
+    },
+    {
+     "text": "Weakness is a negative internal factor. Examples: poor financial condition, lack of skilled employees, old technologies, poor marketing, poor management.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 11. SWOT Analysis. SWOT means Strength, Weakness, Opportunity and Threat. SWOT analysis is a technique and a tool of strategic management used to analyse and identify the internal strengths and weaknesses and the external opportunities and threats of an organisation, to make better decisions. First, strength. Strength is an internal positive factor. Examples: good quality product, brand image, skilled employees, good services, and strong financial position. Second, weakness. Weakness is a negative internal factor. Examples: poor financial condition, lack of skilled employees, old technologies, poor marketing, and poor management."
+  },
+  {
+   "id": "20",
+   "kicker": "UNIT 1  •  SECTION 11  •  SWOT ANALYSIS",
+   "title": "SWOT Analysis — Opportunity and Threat",
+   "blocks": [
+    {
+     "text": "Opportunities are external positive factors. They provide chances for business growth and development. Examples: new market opportunities, increase in customer demand, new technology, government support, expansion.",
+     "type": "para"
+    },
+    {
+     "text": "Threats are an external negative factor. The notes give no examples for threats.",
+     "type": "para"
+    }
+   ],
+   "narration": "Third, opportunities. Opportunities are external positive factors. They provide chances for business growth and development. Examples: new market opportunities, increase in customer demand, new technology, government support, and expansion. Fourth, threats. Threats are an external negative factor. The notes give no examples for threats."
+  },
+  {
+   "id": "21",
+   "kicker": "UNIT 1  •  SECTION 12  •  PORTER'S FIVE FORCES",
+   "title": "Porter's Five Forces Model — 1 and 2",
+   "blocks": [
+    {
+     "text": "Porter's Five Forces model is a strategy tool developed by Michael Porter in 1979. It is used to analyse the level of competition in the industry and understand the profitability of a business. Michael Porter is known as the father of modern competitive strategy.",
+     "type": "para"
+    },
+    {
+     "text": "1. Threat of new entrants — shows how easily a new company can enter the market. More companies means more competitors. Example: a new mobile company entering the market.",
+     "type": "para"
+    },
+    {
+     "text": "2. Bargaining power of suppliers — shows the power of a supplier to increase prices or control the supply of raw materials. Example: a supplier can increase raw material prices.",
+     "type": "para"
+    }
+   ],
+   "narration": "Section 12. Porter's Five Forces Model. The Porter Five Forces model is a strategy tool developed by Michael Porter in 1979. It is used to analyse the level of competition in the industry and understand the profitability of a business. Michael Porter is known as the father of modern competitive strategy. There are five forces. First, threat of new entrants. This shows how easily a new company can enter the market. More companies means more competitors. Example: a new mobile company entering the market. Second, bargaining power of suppliers. This shows the power of a supplier to increase prices or control the supply of raw materials. Example: a supplier can increase raw material prices."
+  },
+  {
+   "id": "22",
+   "kicker": "UNIT 1  •  SECTION 12  •  PORTER'S FIVE FORCES",
+   "title": "Porter's Five Forces Model — 3, 4 and 5",
+   "blocks": [
+    {
+     "text": "3. Bargaining power of buyers — shows the power of a buyer to demand the lowest price and better quality. Because alternatives are available in the market, a customer can compare prices before buying.",
+     "type": "para"
+    },
+    {
+     "text": "4. Threat of substitute products — shows the availability of an alternative product that satisfies the same needs. Example: tea or coffee. A substitute can reduce the demand for a company product.",
+     "type": "para"
+    },
+    {
+     "text": "5. Competitive rivalry — shows the competition between the companies already operating in the market. Example: competition between Pepsi and Coca-Cola. Companies compete on quality, price and quantity.",
+     "type": "para"
+    }
+   ],
+   "narration": "Third, bargaining power of buyers. This shows the power of a buyer to demand the lowest price and better quality. Because alternatives are available in the market, a customer can compare prices before buying. Fourth, threat of substitute products. This shows the availability of an alternative product that satisfies the same needs. Example: tea or coffee. A substitute can reduce the demand for a company product. Fifth, competitive rivalry. This shows the competition between the companies already operating in the market. Example: competition between Pepsi and Coca-Cola. Companies compete on quality, price and quantity."
+  },
+  {
+   "id": "23",
+   "kicker": "UNIT 1  •  SECTION 13  •  LIMITATIONS",
+   "title": "Limitations of Porter's Five Forces — 5",
+   "blocks": [
+    {
+     "items": [
+      "1. Complex analysis — sometimes it becomes difficult to collect and analyse all the required information",
+      "2. Ignores technology — it does not give enough importance to technological changes and innovation",
+      "3. Time consuming — analysing all five forces takes a lot of time",
+      "4. Difficult to apply — it is not easy to apply this model to every industry",
+      "5. Uncertain environment — it cannot accurately predict future market changes"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Section 13. Limitations of Porter's Five Forces Model. There are five limitations. First, complex analysis. Sometimes it becomes difficult to collect and analyse all the required information. Second, it ignores technology. It does not give enough importance to technological changes and innovation. Third, it is time consuming. Analysing all five forces takes a lot of time. Fourth, it is difficult to apply. It is not easy to apply this model to every industry. Fifth, uncertain environment. It cannot accurately predict future market changes."
+  },
+  {
+   "id": "24",
+   "kicker": "UNIT 1  •  SECTION 14  •  VALUE CHAIN ANALYSIS",
+   "title": "Value Chain Analysis",
+   "blocks": [
+    {
+     "text": "Value chain analysis is a strategy management tool developed by Michael Porter in 1985. It shows the series of activities performed by the business to create value of a product for the customer and competitive advantage.",
+     "type": "para"
+    },
+    {
+     "text": "It has two main activities:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "1. Primary activities",
+      "2. Support activities"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Section 14. Value Chain Analysis. Value chain analysis is a strategy management tool developed by Michael Porter in 1985. It shows the series of activities performed by the business to create value of a product for the customer and competitive advantage. It has two main activities. First, primary activities. Second, support activities."
+  },
+  {
+   "id": "25",
+   "kicker": "UNIT 1  •  SECTION 14  •  VALUE CHAIN ANALYSIS",
+   "title": "Value Chain — Primary and Support Activities",
+   "blocks": [
+    {
+     "text": "Primary activities — five:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "Inbound logistics",
+      "Outbound logistics",
+      "Operations",
+      "Marketing and sales",
+      "Services"
+     ],
+     "type": "list"
+    },
+    {
+     "text": "Support activities — four:",
+     "type": "para"
+    },
+    {
+     "items": [
+      "Firm infrastructure",
+      "Human resource management",
+      "Technology development",
+      "Procurement"
+     ],
+     "type": "list"
+    }
+   ],
+   "narration": "Primary activities. There are five. First, inbound logistics. Second, outbound logistics. Third, operations. Fourth, marketing and sales. Fifth, services. Support activities. There are four. First, firm infrastructure. Second, human resource management. Third, technology development. Fourth, procurement."
+  }
+ ],
+ "title": "Strategic Management",
+ "unit": "Unit 1"
+}
