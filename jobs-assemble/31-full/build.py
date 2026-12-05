@@ -86,8 +86,9 @@ CARD_TEXT = {
     "card-03b": ["1922"],
     # "7.5%" with an ASCII % renders NOTHING in drawtext (ffmpeg 8.x + the
     # farm: "Stray %" — %%, \% and the text option all fail the same way).
-    # Fullwidth percent U+FF05 renders cleanly in DejaVu Sans and reads as %.
-    "card-04d": ["7.5\uff05"],
+    # Fullwidth percent U+FF05 is TOFU — DejaVu Sans has no U+FF05 glyph
+    # (verified in the font cmap; v2 proved it on the farm). Spell it out.
+    "card-04d": ["7.5 percent"],
 }
 
 
