@@ -84,7 +84,10 @@ CARDS = [
 CARD_TEXT = {
     "card-01b": ["1635"],
     "card-03b": ["1922"],
-    "card-04d": ["7.5%"],
+    # "7.5%" with an ASCII % renders NOTHING in drawtext (ffmpeg 8.x + the
+    # farm: "Stray %" — %%, \% and the text option all fail the same way).
+    # Fullwidth percent U+FF05 renders cleanly in DejaVu Sans and reads as %.
+    "card-04d": ["7.5\uff05"],
 }
 
 
