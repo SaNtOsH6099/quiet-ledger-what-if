@@ -1,0 +1,170 @@
+{
+ "31-01a": {
+  "frames": 75,
+  "start": 0.0,
+  "span": 2.16,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-01b": {
+  "frames": 87,
+  "start": 2.16,
+  "span": 2.56,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-01c": {
+  "frames": 90,
+  "start": 4.72,
+  "span": 2.68,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-01d": {
+  "frames": 83,
+  "start": 7.4,
+  "span": 2.42,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-02a": {
+  "frames": 71,
+  "start": 9.82,
+  "span": 2.04,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-02b": {
+  "frames": 84,
+  "start": 11.86,
+  "span": 2.46,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "31-02c": {
+  "frames": 93,
+  "start": 14.32,
+  "span": 2.78,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-02d": {
+  "frames": 98,
+  "start": 17.1,
+  "span": 2.94,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-03a": {
+  "frames": 95,
+  "start": 20.04,
+  "span": 2.82,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-03b": {
+  "frames": 108,
+  "start": 22.86,
+  "span": 3.26,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-03c": {
+  "frames": 99,
+  "start": 26.12,
+  "span": 2.98,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-03d": {
+  "frames": 112,
+  "start": 29.1,
+  "span": 3.4,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-03e": {
+  "frames": 108,
+  "start": 32.5,
+  "span": 3.26,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-04a": {
+  "frames": 72,
+  "start": 35.76,
+  "span": 2.08,
+  "particles": 0,
+  "glows": 0,
+  "figure": false
+ },
+ "31-04b": {
+  "frames": 123,
+  "start": 37.84,
+  "span": 3.76,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-04c": {
+  "frames": 117,
+  "start": 41.6,
+  "span": 3.56,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "31-04d": {
+  "frames": 90,
+  "start": 45.16,
+  "span": 2.66,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-04e": {
+  "frames": 65,
+  "start": 47.82,
+  "span": 1.84,
+  "particles": 0,
+  "glows": 0,
+  "figure": false
+ },
+ "31-05a": {
+  "frames": 71,
+  "start": 49.66,
+  "span": 2.02,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-05b": {
+  "frames": 77,
+  "start": 51.68,
+  "span": 2.24,
+  "particles": 1,
+  "glows": 0,
+  "figure": false
+ },
+ "31-05c": {
+  "frames": 65,
+  "start": 53.92,
+  "span": 1.83,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ }
+}
