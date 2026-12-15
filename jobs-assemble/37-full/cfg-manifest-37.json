@@ -1,0 +1,163 @@
+{
+ "37-01": {
+  "start": 0.0,
+  "span": 2.38,
+  "frames": 81,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-02": {
+  "start": 2.38,
+  "span": 1.96,
+  "frames": 69,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-03": {
+  "start": 4.34,
+  "span": 3.62,
+  "frames": 119,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-04": {
+  "start": 7.96,
+  "span": 1.6,
+  "frames": 58,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-05": {
+  "start": 9.56,
+  "span": 2.78,
+  "frames": 93,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-06": {
+  "start": 12.34,
+  "span": 2.16,
+  "frames": 75,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-07": {
+  "start": 14.5,
+  "span": 2.02,
+  "frames": 71,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-08": {
+  "start": 16.52,
+  "span": 2.6,
+  "frames": 88,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-09": {
+  "start": 19.12,
+  "span": 1.7,
+  "frames": 61,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-10": {
+  "start": 20.82,
+  "span": 1.58,
+  "frames": 57,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-11": {
+  "start": 22.4,
+  "span": 3.05,
+  "frames": 102,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-12": {
+  "start": 25.45,
+  "span": 2.67,
+  "frames": 90,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-13": {
+  "start": 28.12,
+  "span": 3.38,
+  "frames": 111,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-14": {
+  "start": 31.5,
+  "span": 2.66,
+  "frames": 90,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-15": {
+  "start": 34.16,
+  "span": 2.58,
+  "frames": 87,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-16": {
+  "start": 36.74,
+  "span": 2.06,
+  "frames": 72,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-17": {
+  "start": 38.8,
+  "span": 3.24,
+  "frames": 107,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-18": {
+  "start": 42.04,
+  "span": 2.58,
+  "frames": 87,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-19": {
+  "start": 44.62,
+  "span": 2.0,
+  "frames": 70,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-20": {
+  "start": 46.62,
+  "span": 1.94,
+  "frames": 68,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-21": {
+  "start": 48.56,
+  "span": 3.92,
+  "frames": 128,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-22": {
+  "start": 52.48,
+  "span": 2.3,
+  "frames": 79,
+  "particles": 2,
+  "glows": 0
+ },
+ "37-23": {
+  "start": 54.78,
+  "span": 2.53,
+  "frames": 86,
+  "particles": 2,
+  "glows": 0
+ }
+}
