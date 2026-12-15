@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.47,Kara,,0,0,0,,{\kf10}what {\kf10}if {\kf10}your {\kf21}skin\N {\kf32}turned {\kf28}clear {\kf30}like
+Dialogue: 0,0:00:01.47,0:00:03.21,Kara,,0,0,0,,{\kf76}glass, {\kf10}you {\kf10}would\N {\kf10}not {\kf68}vanish,
+Dialogue: 0,0:00:03.62,0:00:04.96,Kara,,0,0,0,,{\kf10}you {\kf10}would {\kf18}become\N {\kf14}a {\kf30}window {\kf22}onto {\kf30}red
+Dialogue: 0,0:00:04.96,0:00:06.95,Kara,,0,0,0,,{\kf62}muscle,{\kf39} {\kf11}yellow {\kf86}fat,
+Dialogue: 0,0:00:06.95,0:00:07.92,Kara,,0,0,0,,{\kf10}branching {\kf87}veins:
+Dialogue: 0,0:00:08.33,0:00:09.95,Kara,,0,0,0,,{\kf19}skin {\kf24}looks {\kf44}solid\N {\kf32}mainly {\kf43}because
+Dialogue: 0,0:00:09.95,0:00:12.66,Kara,,0,0,0,,{\kf65}water,{\kf24} {\kf37}fat,{\kf29} {\kf19}proteins\N {\kf60}inside {\kf16}it {\kf22}bend
+Dialogue: 0,0:00:12.66,0:00:13.74,Kara,,0,0,0,,{\kf36}light {\kf72}differently,
+Dialogue: 0,0:00:14.43,0:00:15.56,Kara,,0,0,0,,{\kf10}scattering {\kf23}it\N {\kf16}like {\kf64}fog,
+Dialogue: 0,0:00:16.07,0:00:17.51,Kara,,0,0,0,,{\kf10}so {\kf43}transparency\N {\kf49}means {\kf42}stopping
+Dialogue: 0,0:00:17.51,0:00:18.47,Kara,,0,0,0,,{\kf34}that {\kf62}scatter,
+Dialogue: 0,0:00:18.88,0:00:20.11,Kara,,0,0,0,,{\kf10}not {\kf13}just\N {\kf24}removing {\kf77}colour:
+Dialogue: 0,0:00:20.53,0:00:21.40,Kara,,0,0,0,,{\kf13}without {\kf74}melanin,
+Dialogue: 0,0:00:21.40,0:00:23.39,Kara,,0,0,0,,{\kf13}your {\kf47}built-in\N {\kf89}sunscreen,{\kf33} {\kf17}sunlight
+Dialogue: 0,0:00:23.39,0:00:25.12,Kara,,0,0,0,,{\kf30}would {\kf18}reach\N {\kf68}deeper,{\kf35} {\kf23}burning
+Dialogue: 0,0:00:25.12,0:00:25.79,Kara,,0,0,0,,{\kf30}living {\kf36}tissue,
+Dialogue: 0,0:00:25.79,0:00:27.55,Kara,,0,0,0,,{\kf32}damaging{\kf57} {\kf88}dna,
+Dialogue: 0,0:00:27.91,0:00:29.70,Kara,,0,0,0,,{\kf30}destroying {\kf72}folate\N {\kf14}in {\kf10}your {\kf53}blood:
+Dialogue: 0,0:00:30.20,0:00:31.69,Kara,,0,0,0,,{\kf10}glass {\kf35}frogs\N {\kf39}go {\kf65}further,
+Dialogue: 0,0:00:32.05,0:00:34.07,Kara,,0,0,0,,{\kf14}hiding {\kf22}almost {\kf102}90%\N {\kf10}of {\kf10}their {\kf14}red {\kf30}cells
+Dialogue: 0,0:00:34.07,0:00:36.18,Kara,,0,0,0,,{\kf48}inside {\kf16}a {\kf30}reflective\N {\kf50}liver {\kf50}while {\kf18}they
+Dialogue: 0,0:00:36.18,0:00:39.21,Kara,,0,0,0,,{\kf57}sleep,{\kf38} {\kf13}becoming {\kf42}2\N {\kf24}to {\kf24}3 {\kf34}times {\kf70}clearer,
+Dialogue: 0,0:00:39.62,0:00:40.75,Kara,,0,0,0,,{\kf10}but {\kf10}your {\kf18}blood\N {\kf17}would {\kf32}betray {\kf26}you
+Dialogue: 0,0:00:40.75,0:00:42.57,Kara,,0,0,0,,{\kf11}with {\kf17}every\N {\kf72}pulse, {\kf82}blush,
+Dialogue: 0,0:00:42.57,0:00:44.61,Kara,,0,0,0,,{\kf46}bruise:{\kf65} {\kf31}scientists\N {\kf38}have {\kf24}already
+Dialogue: 0,0:00:44.61,0:00:45.95,Kara,,0,0,0,,{\kf32}cleared {\kf42}living\N {\kf26}mouse {\kf34}skin
+Dialogue: 0,0:00:45.95,0:00:47.33,Kara,,0,0,0,,{\kf16}with {\kf10}a {\kf22}yellow\N {\kf38}food {\kf52}dye,
+Dialogue: 0,0:00:47.91,0:00:49.40,Kara,,0,0,0,,{\kf10}though {\kf13}human {\kf40}skin\N {\kf18}is {\kf18}about {\kf28}10 {\kf22}times
+Dialogue: 0,0:00:49.40,0:00:51.61,Kara,,0,0,0,,{\kf65}thicker,{\kf43} {\kf10}so {\kf10}that\N {\kf15}window {\kf42}stays {\kf36}shut,
+Dialogue: 0,0:00:51.61,0:00:52.66,Kara,,0,0,0,,{\kf21}for{\kf41} {\kf43}now.
