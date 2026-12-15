@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.87,Kara,,0,0,0,,{\kf10}if {\kf10}your {\kf23}eyes {\kf20}could\N {\kf18}see {\kf36}radio {\kf64}waves,
+Dialogue: 0,0:00:02.15,0:00:03.44,Kara,,0,0,0,,{\kf20}darkness {\kf36}would\N {\kf26}never {\kf26}look {\kf22}empty
+Dialogue: 0,0:00:03.44,0:00:05.74,Kara,,0,0,0,,{\kf71}again,{\kf43} {\kf10}because\N {\kf23}visible {\kf43}light {\kf20}is {\kf20}only
+Dialogue: 0,0:00:05.74,0:00:07.53,Kara,,0,0,0,,{\kf17}a {\kf29}tiny {\kf54}sliver\N {\kf18}of {\kf14}all {\kf47}light,
+Dialogue: 0,0:00:07.95,0:00:10.16,Kara,,0,0,0,,{\kf10}while {\kf23}one {\kf20}fm {\kf38}wave\N {\kf42}stretches {\kf42}roughly {\kf46}3
+Dialogue: 0,0:00:10.16,0:00:11.90,Kara,,0,0,0,,{\kf38}metres {\kf31}from\N {\kf21}crest {\kf28}to {\kf56}crest,
+Dialogue: 0,0:00:12.39,0:00:14.33,Kara,,0,0,0,,{\kf10}so {\kf27}broadcast\N {\kf74}towers, {\kf83}phones,
+Dialogue: 0,0:00:14.68,0:00:16.78,Kara,,0,0,0,,{\kf34}satellites {\kf35}would\N {\kf23}glow {\kf36}like {\kf82}lanterns,
+Dialogue: 0,0:00:17.23,0:00:19.24,Kara,,0,0,0,,{\kf10}many {\kf25}walls {\kf30}would\N {\kf22}fade {\kf40}toward {\kf74}glass,
+Dialogue: 0,0:00:19.67,0:00:21.35,Kara,,0,0,0,,{\kf10}metal {\kf17}would {\kf22}cast\N {\kf36}hard {\kf83}shadows,
+Dialogue: 0,0:00:21.86,0:00:23.31,Kara,,0,0,0,,{\kf10}yet {\kf10}the {\kf17}whole\N {\kf42}scene {\kf32}would {\kf34}smear
+Dialogue: 0,0:00:23.31,0:00:25.92,Kara,,0,0,0,,{\kf46}into {\kf61}fog,{\kf51} {\kf11}because\N {\kf27}waves {\kf40}that {\kf26}long
+Dialogue: 0,0:00:25.92,0:00:28.54,Kara,,0,0,0,,{\kf46}bend {\kf40}around\N {\kf54}edges, {\kf25}erase{\kf54} {\kf43}small
+Dialogue: 0,0:00:28.54,0:00:31.17,Kara,,0,0,0,,{\kf90}details,{\kf42} {\kf17}demand\N {\kf38}an {\kf30}eye {\kf46}kilometres
+Dialogue: 0,0:00:31.17,0:00:33.41,Kara,,0,0,0,,{\kf48}wide {\kf46}for {\kf34}vision\N {\kf22}as {\kf28}sharp {\kf24}as {\kf22}yours
+Dialogue: 0,0:00:33.41,0:00:35.86,Kara,,0,0,0,,{\kf63}now,{\kf56} {\kf33}overhead {\kf18}the\N {\kf14}milky {\kf44}way {\kf18}would
+Dialogue: 0,0:00:35.86,0:00:38.00,Kara,,0,0,0,,{\kf28}blaze {\kf49}through {\kf11}a\N {\kf26}sky {\kf36}that {\kf32}never {\kf32}fully
+Dialogue: 0,0:00:38.00,0:00:40.22,Kara,,0,0,0,,{\kf77}darkens,{\kf53} {\kf10}although\N {\kf31}every {\kf32}colour {\kf19}you
+Dialogue: 0,0:00:40.22,0:00:41.80,Kara,,0,0,0,,{\kf36}imagined {\kf28}there\N {\kf14}would {\kf17}be {\kf63}invented,
+Dialogue: 0,0:00:42.23,0:00:43.99,Kara,,0,0,0,,{\kf10}since {\kf32}radio {\kf28}waves\N {\kf54}themselves {\kf52}carry
+Dialogue: 0,0:00:43.99,0:00:45.34,Kara,,0,0,0,,{\kf30}no {\kf32}colour {\kf18}of\N {\kf12}their {\kf44}own.
