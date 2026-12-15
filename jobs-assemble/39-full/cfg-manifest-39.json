@@ -1,0 +1,146 @@
+{
+ "39-01a": {
+  "frames": 102,
+  "start": 0.0,
+  "span": 3.06,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-01b": {
+  "frames": 129,
+  "start": 3.06,
+  "span": 3.96,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-01c": {
+  "frames": 103,
+  "start": 7.02,
+  "span": 3.1,
+  "particles": 3,
+  "glows": 0,
+  "figure": false
+ },
+ "39-01d": {
+  "frames": 125,
+  "start": 10.12,
+  "span": 3.82,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-02a": {
+  "frames": 70,
+  "start": 13.94,
+  "span": 2.0,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-02b": {
+  "frames": 83,
+  "start": 15.94,
+  "span": 2.44,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-02c": {
+  "frames": 126,
+  "start": 18.38,
+  "span": 3.86,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-03a": {
+  "frames": 80,
+  "start": 22.24,
+  "span": 2.32,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-03b": {
+  "frames": 68,
+  "start": 24.56,
+  "span": 1.92,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-03c": {
+  "frames": 63,
+  "start": 26.48,
+  "span": 1.78,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-03d": {
+  "frames": 92,
+  "start": 28.26,
+  "span": 2.72,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-04a": {
+  "frames": 71,
+  "start": 30.98,
+  "span": 2.02,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-04b": {
+  "frames": 51,
+  "start": 33.0,
+  "span": 1.36,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-04c": {
+  "frames": 87,
+  "start": 34.36,
+  "span": 2.56,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-04d": {
+  "frames": 86,
+  "start": 36.92,
+  "span": 2.54,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-05a": {
+  "frames": 108,
+  "start": 39.46,
+  "span": 3.26,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ },
+ "39-05b": {
+  "frames": 64,
+  "start": 42.72,
+  "span": 1.8,
+  "particles": 2,
+  "glows": 1,
+  "figure": false
+ },
+ "39-05c": {
+  "frames": 125,
+  "start": 44.52,
+  "span": 3.82,
+  "particles": 2,
+  "glows": 0,
+  "figure": false
+ }
+}
