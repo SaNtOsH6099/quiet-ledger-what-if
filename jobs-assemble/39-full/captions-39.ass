@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.53,Kara,,0,0,0,,{\kf10}what {\kf10}if {\kf10}your {\kf27}baby\N {\kf22}had {\kf14}to {\kf26}hatch {\kf28}from
+Dialogue: 0,0:00:01.53,0:00:02.62,Kara,,0,0,0,,{\kf12}an {\kf28}egg {\kf22}you {\kf48}laid,
+Dialogue: 0,0:00:03.02,0:00:04.40,Kara,,0,0,0,,{\kf12}because {\kf20}that {\kf18}one\N {\kf34}shell {\kf26}would {\kf14}need {\kf14}to
+Dialogue: 0,0:00:04.40,0:00:06.10,Kara,,0,0,0,,{\kf30}carry {\kf52}everything\N {\kf30}before {\kf28}it {\kf12}was {\kf18}even
+Dialogue: 0,0:00:06.10,0:00:08.33,Kara,,0,0,0,,{\kf56}laid:{\kf42} {\kf52}food,{\kf24} {\kf49}water,
+Dialogue: 0,0:00:08.97,0:00:09.94,Kara,,0,0,0,,{\kf10}calcium {\kf25}for {\kf62}bone,
+Dialogue: 0,0:00:10.30,0:00:11.60,Kara,,0,0,0,,{\kf10}all {\kf28}packed\N {\kf24}in {\kf68}advance,
+Dialogue: 0,0:00:11.95,0:00:13.53,Kara,,0,0,0,,{\kf10}with {\kf12}no {\kf40}refill\N {\kf40}ever {\kf56}coming,
+Dialogue: 0,0:00:13.94,0:00:15.68,Kara,,0,0,0,,{\kf10}a {\kf40}placenta {\kf14}works\N {\kf26}the {\kf31}opposite {\kf53}way,
+Dialogue: 0,0:00:16.05,0:00:17.63,Kara,,0,0,0,,{\kf10}feeding {\kf19}a {\kf24}baby\N {\kf44}continuously {\kf60}for
+Dialogue: 0,0:00:17.63,0:00:19.62,Kara,,0,0,0,,{\kf57}months,{\kf29} {\kf10}a {\kf12}steady\N {\kf40}supply {\kf32}that {\kf20}helps
+Dialogue: 0,0:00:19.62,0:00:21.80,Kara,,0,0,0,,{\kf34}fund {\kf22}our {\kf34}large,\N {\kf50}hungry {\kf78}brains,
+Dialogue: 0,0:00:22.19,0:00:24.27,Kara,,0,0,0,,{\kf10}so {\kf10}a {\kf17}human {\kf34}egg\N {\kf28}hits {\kf10}a {\kf24}brutal {\kf75}trade,
+Dialogue: 0,0:00:24.64,0:00:26.01,Kara,,0,0,0,,{\kf13}stay {\kf32}small\N {\kf22}enough {\kf24}to {\kf47}lay,
+Dialogue: 0,0:00:26.43,0:00:28.14,Kara,,0,0,0,,{\kf10}then {\kf10}hatch {\kf15}a {\kf28}far\N {\kf38}smaller {\kf70}baby,
+Dialogue: 0,0:00:28.55,0:00:30.14,Kara,,0,0,0,,{\kf10}or {\kf10}grow {\kf41}enormous\N {\kf44}just {\kf15}to {\kf15}hold {\kf24}more
+Dialogue: 0,0:00:30.14,0:00:32.80,Kara,,0,0,0,,{\kf54}yolk,{\kf46} {\kf14}after {\kf25}laying\N {\kf34}comes {\kf93}incubation,
+Dialogue: 0,0:00:33.21,0:00:34.93,Kara,,0,0,0,,{\kf14}guarding {\kf23}a {\kf27}fragile\N {\kf47}shell {\kf32}while {\kf29}air
+Dialogue: 0,0:00:34.93,0:00:36.68,Kara,,0,0,0,,{\kf42}seeps {\kf25}through\N {\kf33}tiny {\kf75}pores,
+Dialogue: 0,0:00:37.09,0:00:39.11,Kara,,0,0,0,,{\kf10}one {\kf27}crack {\kf39}putting\N {\kf46}everything {\kf26}at {\kf54}risk,
+Dialogue: 0,0:00:39.53,0:00:41.18,Kara,,0,0,0,,{\kf37}platypuses {\kf36}still\N {\kf18}do {\kf16}this {\kf58}today,
+Dialogue: 0,0:00:41.18,0:00:42.45,Kara,,0,0,0,,{\kf10}laying{\kf46} {\kf72}eggs,
+Dialogue: 0,0:00:42.85,0:00:43.67,Kara,,0,0,0,,{\kf10}then {\kf15}nursing\N {\kf33}their {\kf24}young
+Dialogue: 0,0:00:43.67,0:00:45.92,Kara,,0,0,0,,{\kf19}with {\kf51}milk,{\kf42} {\kf10}while {\kf10}our\N {\kf23}own {\kf70}yolk-making
+Dialogue: 0,0:00:45.92,0:00:48.13,Kara,,0,0,0,,{\kf26}genes {\kf58}quietly\N {\kf49}broke {\kf32}long {\kf56}ago.
