@@ -1,0 +1,305 @@
+{
+ "37r-01": {
+  "still": "08",
+  "start": 0,
+  "span": 5.16,
+  "frames": 165,
+  "zoom": 0.024,
+  "kinds": [
+   "fall",
+   "rise"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-02": {
+  "still": "01",
+  "start": 5.16,
+  "span": 1.72,
+  "frames": 62,
+  "zoom": 0.026,
+  "kinds": [
+   "fall"
+  ],
+  "particles": 1,
+  "glows": 0
+ },
+ "37r-03": {
+  "still": "07",
+  "start": 6.88,
+  "span": 3.08,
+  "frames": 102,
+  "zoom": 0.028,
+  "kinds": [
+   "motes",
+   "rise"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-04": {
+  "still": "05",
+  "start": 9.96,
+  "span": 1.84,
+  "frames": 65,
+  "zoom": -0.014,
+  "kinds": [
+   "fountains",
+   "rise"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-05": {
+  "still": "07",
+  "start": 11.8,
+  "span": 2.28,
+  "frames": 78,
+  "zoom": -0.02,
+  "kinds": [
+   "motes",
+   "fall"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-06": {
+  "still": "03",
+  "start": 14.08,
+  "span": 2.98,
+  "frames": 99,
+  "zoom": 0.022,
+  "kinds": [
+   "motes",
+   "fall"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-07": {
+  "still": "06",
+  "start": 17.06,
+  "span": 2.26,
+  "frames": 78,
+  "zoom": 0.026,
+  "kinds": [
+   "embers"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-08": {
+  "still": "04",
+  "start": 19.32,
+  "span": 2.14,
+  "frames": 74,
+  "zoom": -0.018,
+  "kinds": [
+   "beam",
+   "rise"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-09": {
+  "still": "09",
+  "start": 21.46,
+  "span": 2.54,
+  "frames": 86,
+  "zoom": 0.016,
+  "kinds": [
+   "dust",
+   "motes"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-10": {
+  "still": "10",
+  "start": 24.0,
+  "span": 2.22,
+  "frames": 77,
+  "zoom": -0.012,
+  "kinds": [
+   "motes"
+  ],
+  "particles": 1,
+  "glows": 0
+ },
+ "37r-11": {
+  "still": "11",
+  "start": 26.22,
+  "span": 4.24,
+  "frames": 137,
+  "zoom": 0.02,
+  "kinds": [
+   "fall",
+   "dust"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-12": {
+  "still": "12",
+  "start": 30.46,
+  "span": 3.06,
+  "frames": 102,
+  "zoom": -0.016,
+  "kinds": [
+   "dust",
+   "motes"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-13": {
+  "still": "13",
+  "start": 33.52,
+  "span": 2.34,
+  "frames": 80,
+  "zoom": 0.03,
+  "kinds": [
+   "fall",
+   "motes"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-14": {
+  "still": "14",
+  "start": 35.86,
+  "span": 2.82,
+  "frames": 95,
+  "zoom": -0.022,
+  "kinds": [
+   "motes",
+   "fall"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-15": {
+  "still": "15",
+  "start": 38.68,
+  "span": 2.3,
+  "frames": 79,
+  "zoom": 0.024,
+  "kinds": [
+   "fall",
+   "rise"
+  ],
+  "particles": 2,
+  "glows": 0
+ },
+ "37r-16": {
+  "still": "16",
+  "start": 40.98,
+  "span": 2.78,
+  "frames": 93,
+  "zoom": -0.014,
+  "kinds": [
+   "dust",
+   "fall"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-17": {
+  "still": "17",
+  "start": 43.76,
+  "span": 4.44,
+  "frames": 143,
+  "zoom": 0.018,
+  "kinds": [
+   "embers"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-18": {
+  "still": "18",
+  "start": 48.2,
+  "span": 1.54,
+  "frames": 56,
+  "zoom": 0.028,
+  "kinds": [
+   "embers"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-19": {
+  "still": "19",
+  "start": 49.74,
+  "span": 1.96,
+  "frames": 69,
+  "zoom": -0.015,
+  "kinds": [
+   "motes"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-20": {
+  "still": "20",
+  "start": 51.7,
+  "span": 1.65,
+  "frames": 60,
+  "zoom": 0.02,
+  "kinds": [
+   "motes"
+  ],
+  "particles": 1,
+  "glows": 0
+ },
+ "37r-21": {
+  "still": "21",
+  "start": 53.35,
+  "span": 4.27,
+  "frames": 138,
+  "zoom": -0.012,
+  "kinds": [
+   "beam",
+   "dust"
+  ],
+  "particles": 2,
+  "glows": 1
+ },
+ "37r-22": {
+  "still": "22",
+  "start": 57.62,
+  "span": 4.48,
+  "frames": 144,
+  "zoom": 0.022,
+  "kinds": [
+   "motes"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-23": {
+  "still": "22",
+  "start": 62.1,
+  "span": 2.54,
+  "frames": 86,
+  "zoom": -0.026,
+  "kinds": [
+   "motes"
+  ],
+  "particles": 1,
+  "glows": 1
+ },
+ "37r-24": {
+  "still": "23",
+  "start": 64.64,
+  "span": 3.2,
+  "frames": 106,
+  "zoom": -0.016,
+  "kinds": [
+   "rise",
+   "dust"
+  ],
+  "particles": 2,
+  "glows": 1
+ }
+}
