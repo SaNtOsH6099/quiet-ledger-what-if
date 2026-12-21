@@ -1,0 +1,403 @@
+{
+ "31r-s01": {
+  "still": "01a",
+  "frames": 95,
+  "start": 0.0,
+  "span": 2.84,
+  "words": [
+   1,
+   7
+  ],
+  "zoom": 0.028,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 1
+ },
+ "31r-s02": {
+  "still": "04c",
+  "frames": 66,
+  "start": 2.84,
+  "span": 1.88,
+  "words": [
+   8,
+   13
+  ],
+  "zoom": 0.02,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 1
+ },
+ "31r-s03": {
+  "still": "01b",
+  "frames": 106,
+  "start": 4.72,
+  "span": 3.2,
+  "words": [
+   14,
+   23
+  ],
+  "zoom": -0.02,
+  "kinds": [
+   "embers",
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s04": {
+  "still": "01c",
+  "frames": 44,
+  "start": 7.92,
+  "span": 1.12,
+  "words": [
+   24,
+   26
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "breath",
+   "rise"
+  ],
+  "glows": 0
+ },
+ "31r-s05": {
+  "still": "01d",
+  "frames": 71,
+  "start": 9.04,
+  "span": 2.03,
+  "words": [
+   27,
+   31
+  ],
+  "zoom": 0.026,
+  "kinds": [
+   "beam",
+   "beam"
+  ],
+  "glows": 0
+ },
+ "31r-s06": {
+  "still": "02a",
+  "frames": 85,
+  "start": 11.07,
+  "span": 2.5,
+  "words": [
+   32,
+   37
+  ],
+  "zoom": -0.015,
+  "kinds": [
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s07": {
+  "still": "02b",
+  "frames": 87,
+  "start": 13.57,
+  "span": 2.56,
+  "words": [
+   38,
+   44
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 1
+ },
+ "31r-s08": {
+  "still": "02c",
+  "frames": 60,
+  "start": 16.13,
+  "span": 1.67,
+  "words": [
+   45,
+   50
+  ],
+  "zoom": 0.02,
+  "kinds": [
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s09": {
+  "still": "02d",
+  "frames": 57,
+  "start": 17.8,
+  "span": 1.57,
+  "words": [
+   51,
+   54
+  ],
+  "zoom": -0.025,
+  "kinds": [
+   "beam",
+   "beam"
+  ],
+  "glows": 0
+ },
+ "31r-s10": {
+  "still": "03a",
+  "frames": 72,
+  "start": 19.37,
+  "span": 2.06,
+  "words": [
+   55,
+   59
+  ],
+  "zoom": 0.018,
+  "kinds": [
+   "fall",
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s11": {
+  "still": "03b",
+  "frames": 71,
+  "start": 21.43,
+  "span": 2.05,
+  "words": [
+   60,
+   64
+  ],
+  "zoom": 0.022,
+  "kinds": [
+   "rise"
+  ],
+  "glows": 0
+ },
+ "31r-s12": {
+  "still": "03c",
+  "frames": 96,
+  "start": 23.48,
+  "span": 2.86,
+  "words": [
+   65,
+   72
+  ],
+  "zoom": 0.028,
+  "kinds": [
+   "beam",
+   "fall"
+  ],
+  "glows": 0
+ },
+ "31r-s13": {
+  "still": "05c",
+  "frames": 81,
+  "start": 26.34,
+  "span": 2.37,
+  "words": [
+   73,
+   80
+  ],
+  "zoom": 0.024,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 1
+ },
+ "31r-s14": {
+  "still": "04a",
+  "frames": 94,
+  "start": 28.71,
+  "span": 2.79,
+  "words": [
+   81,
+   87
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "31r-s15": {
+  "still": "04b",
+  "frames": 89,
+  "start": 31.5,
+  "span": 2.62,
+  "words": [
+   88,
+   94
+  ],
+  "zoom": -0.02,
+  "kinds": [
+   "dust",
+   "motes"
+  ],
+  "glows": 1
+ },
+ "31r-s16": {
+  "still": "04b",
+  "frames": 145,
+  "start": 34.12,
+  "span": 4.49,
+  "words": [
+   95,
+   105
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "motes",
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s17": {
+  "still": "04b",
+  "frames": 75,
+  "start": 38.61,
+  "span": 2.17,
+  "words": [
+   106,
+   110
+  ],
+  "zoom": -0.028,
+  "kinds": [
+   "motes",
+   "dust"
+  ],
+  "glows": 0
+ },
+ "31r-s18": {
+  "still": "04c",
+  "frames": 92,
+  "start": 40.78,
+  "span": 2.74,
+  "words": [
+   111,
+   118
+  ],
+  "zoom": 0.025,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 1
+ },
+ "31r-s19": {
+  "still": "04d",
+  "frames": 80,
+  "start": 43.52,
+  "span": 2.33,
+  "words": [
+   119,
+   126
+  ],
+  "zoom": -0.015,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 0
+ },
+ "31r-s20": {
+  "still": "04e",
+  "frames": 70,
+  "start": 45.85,
+  "span": 2.01,
+  "words": [
+   127,
+   131
+  ],
+  "zoom": -0.02,
+  "kinds": [
+   "rise"
+  ],
+  "glows": 0
+ },
+ "31r-s21": {
+  "still": "04b",
+  "frames": 58,
+  "start": 47.86,
+  "span": 1.6,
+  "words": [
+   132,
+   134
+  ],
+  "zoom": -0.03,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 1
+ },
+ "31r-s22": {
+  "still": "05b",
+  "frames": 115,
+  "start": 49.46,
+  "span": 3.5,
+  "words": [
+   135,
+   140
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "31r-s23": {
+  "still": "04d",
+  "frames": 118,
+  "start": 52.96,
+  "span": 3.6,
+  "words": [
+   141,
+   149
+  ],
+  "zoom": 0.012,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 1
+ },
+ "31r-s24": {
+  "still": "03e",
+  "frames": 67,
+  "start": 56.56,
+  "span": 1.89,
+  "words": [
+   150,
+   153
+  ],
+  "zoom": -0.02,
+  "kinds": [
+   "rise"
+  ],
+  "glows": 0
+ },
+ "31r-s25": {
+  "still": "05a",
+  "frames": 104,
+  "start": 58.45,
+  "span": 3.12,
+  "words": [
+   154,
+   160
+  ],
+  "zoom": 0.02,
+  "kinds": [
+   "embers",
+   "dust"
+  ],
+  "glows": 1
+ },
+ "31r-s26": {
+  "still": "04a",
+  "frames": 85,
+  "start": 61.57,
+  "span": 2.51,
+  "words": [
+   161,
+   168
+  ],
+  "zoom": 0.03,
+  "kinds": [
+   "motes",
+   "fall"
+  ],
+  "glows": 0
+ }
+}
