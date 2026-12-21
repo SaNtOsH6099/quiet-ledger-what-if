@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.42,Kara,,0,0,0,,{\kf14}sauce {\kf29}on {\kf10}your\N {\kf23}fingers {\kf60}again.
+Dialogue: 0,0:00:01.84,0:00:03.27,Kara,,0,0,0,,{\kf16}everyone {\kf44}else's\N {\kf54}fingers {\kf29}too.
+Dialogue: 0,0:00:03.73,0:00:05.38,Kara,,0,0,0,,{\kf10}that {\kf10}is {\kf17}dinner\N {\kf24}without {\kf104}forks,
+Dialogue: 0,0:00:05.38,0:00:06.43,Kara,,0,0,0,,{\kf13}sticky {\kf92}hands,
+Dialogue: 0,0:00:06.43,0:00:07.40,Kara,,0,0,0,,{\kf11}slippery {\kf86}pasta,
+Dialogue: 0,0:00:07.81,0:00:09.58,Kara,,0,0,0,,{\kf31}centuries {\kf38}of\N {\kf18}eating {\kf32}by {\kf58}touch.
+Dialogue: 0,0:00:09.98,0:00:11.96,Kara,,0,0,0,,{\kf22}byzantine {\kf52}nobles\N {\kf34}used {\kf41}forks {\kf38}by {\kf11}the
+Dialogue: 0,0:00:11.96,0:00:12.86,Kara,,0,0,0,,{\kf22}7th {\kf67}century,
+Dialogue: 0,0:00:13.29,0:00:14.51,Kara,,0,0,0,,{\kf10}persian {\kf37}courts\N {\kf32}by {\kf12}the {\kf31}9th,
+Dialogue: 0,0:00:15.05,0:00:16.45,Kara,,0,0,0,,{\kf15}europe {\kf32}still\N {\kf16}ate {\kf24}by {\kf53}hand.
+Dialogue: 0,0:00:16.90,0:00:19.50,Kara,,0,0,0,,{\kf10}in {\kf99}1004,{\kf41} {\kf18}byzantine\N {\kf56}princess {\kf36}maria
+Dialogue: 0,0:00:19.50,0:00:21.21,Kara,,0,0,0,,{\kf50}reached {\kf24}venice\N {\kf40}for {\kf10}her {\kf47}wedding
+Dialogue: 0,0:00:21.64,0:00:23.13,Kara,,0,0,0,,{\kf19}carrying {\kf32}golden\N {\kf42}forks {\kf34}with {\kf22}2
+Dialogue: 0,0:00:23.13,0:00:25.07,Kara,,0,0,0,,{\kf77}prongs.{\kf43} {\kf10}at {\kf10}the\N {\kf12}feast {\kf26}she {\kf16}ate
+Dialogue: 0,0:00:25.07,0:00:26.87,Kara,,0,0,0,,{\kf18}with {\kf48}one,{\kf35} {\kf10}never\N {\kf23}touching {\kf46}food,
+Dialogue: 0,0:00:26.87,0:00:29.58,Kara,,0,0,0,,{\kf25}clergy{\kf62} {\kf35}condemned\N {\kf50}it:{\kf43} {\kf10}god {\kf20}gave {\kf26}people
+Dialogue: 0,0:00:29.58,0:00:31.84,Kara,,0,0,0,,{\kf35}natural {\kf90}forks,\N{\kf32} {\kf10}their {\kf60}fingers,
+Dialogue: 0,0:00:32.23,0:00:33.55,Kara,,0,0,0,,{\kf13}metal {\kf32}copies\N {\kf46}insulted {\kf41}him.
+Dialogue: 0,0:00:34.10,0:00:35.99,Kara,,0,0,0,,{\kf10}2 {\kf16}years {\kf55}later\N {\kf10}plague {\kf39}killed {\kf59}maria,
+Dialogue: 0,0:00:36.45,0:00:37.73,Kara,,0,0,0,,{\kf10}her {\kf46}husband,\N{\kf20} {\kf10}her {\kf41}son,
+Dialogue: 0,0:00:38.15,0:00:39.78,Kara,,0,0,0,,{\kf10}a {\kf10}monk {\kf32}later {\kf26}called\N {\kf15}it {\kf45}god's {\kf25}punishment
+Dialogue: 0,0:00:39.78,0:00:42.51,Kara,,0,0,0,,{\kf43}for {\kf48}vanity,{\kf48} {\kf15}europe\N {\kf54}shunned {\kf28}forks {\kf37}for
+Dialogue: 0,0:00:42.51,0:00:44.06,Kara,,0,0,0,,{\kf35}400 {\kf50}years\N {\kf39}after {\kf31}that.
+Dialogue: 0,0:00:44.53,0:00:46.35,Kara,,0,0,0,,{\kf10}in {\kf40}italy,{\kf39} {\kf26}candied\N {\kf26}fruit {\kf41}defeated
+Dialogue: 0,0:00:46.35,0:00:49.02,Kara,,0,0,0,,{\kf84}fingers,{\kf42} {\kf10}pasta\N {\kf50}escaped {\kf82}spoons,
+Dialogue: 0,0:00:49.45,0:00:51.17,Kara,,0,0,0,,{\kf10}the {\kf10}fork {\kf40}returned\N {\kf40}until {\kf34}using {\kf38}one
+Dialogue: 0,0:00:51.17,0:00:52.42,Kara,,0,0,0,,{\kf30}meant {\kf21}good\N {\kf35}manners {\kf29}by {\kf10}the
+Dialogue: 0,0:00:52.42,0:00:53.65,Kara,,0,0,0,,{\kf77}15th {\kf10}century {\kf36}there.
+Dialogue: 0,0:00:54.09,0:00:55.70,Kara,,0,0,0,,{\kf10}your {\kf16}fork {\kf44}survived\N {\kf44}being {\kf30}called {\kf18}an
+Dialogue: 0,0:00:55.70,0:00:57.87,Kara,,0,0,0,,{\kf32}insult {\kf30}to {\kf20}god {\kf46}before\N {\kf22}manners {\kf42}claimed {\kf25}it.
