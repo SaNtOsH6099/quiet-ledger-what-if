@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.12,Kara,,0,0,0,,{\kf10}what {\kf10}if {\kf10}a\N {\kf35}handshake {\kf42}tasted
+Dialogue: 0,0:00:01.12,0:00:03.17,Kara,,0,0,0,,{\kf44}bitter {\kf32}through\N {\kf12}your {\kf57}palm?{\kf43} {\kf17}school
+Dialogue: 0,0:00:03.17,0:00:05.12,Kara,,0,0,0,,{\kf27}taught {\kf23}you {\kf23}taste\N {\kf36}lives {\kf30}in {\kf23}tidy {\kf33}tongue
+Dialogue: 0,0:00:05.12,0:00:07.02,Kara,,0,0,0,,{\kf66}zones.{\kf36} {\kf15}sweet\N {\kf16}at {\kf12}the {\kf45}tip,
+Dialogue: 0,0:00:07.21,0:00:08.08,Kara,,0,0,0,,{\kf10}bitter {\kf19}at {\kf10}the {\kf48}back.
+Dialogue: 0,0:00:08.48,0:00:09.49,Kara,,0,0,0,,{\kf10}that {\kf10}map {\kf22}is {\kf59}wrong.
+Dialogue: 0,0:00:10.05,0:00:11.48,Kara,,0,0,0,,{\kf10}every {\kf21}taste {\kf32}bud\N {\kf26}patch {\kf31}can {\kf23}catch
+Dialogue: 0,0:00:11.48,0:00:13.09,Kara,,0,0,0,,{\kf38}every {\kf42}basic {\kf81}taste.
+Dialogue: 0,0:00:13.55,0:00:14.82,Kara,,0,0,0,,{\kf10}taste {\kf19}was {\kf24}never\N {\kf34}trapped {\kf24}in {\kf16}mouths
+Dialogue: 0,0:00:14.82,0:00:17.53,Kara,,0,0,0,,{\kf83}either.{\kf43} {\kf10}a {\kf28}catfish\N {\kf38}carries {\kf30}real {\kf38}taste
+Dialogue: 0,0:00:17.53,0:00:19.75,Kara,,0,0,0,,{\kf28}buds {\kf28}across\N {\kf74}skin,{\kf44} {\kf49}fins,
+Dialogue: 0,0:00:20.05,0:00:21.81,Kara,,0,0,0,,{\kf110}whiskers, {\kf10}sampling\N {\kf22}river {\kf34}chemicals
+Dialogue: 0,0:00:21.81,0:00:24.45,Kara,,0,0,0,,{\kf59}before {\kf39}food\N {\kf32}reaches {\kf26}its {\kf108}mouth.
+Dialogue: 0,0:00:24.45,0:00:26.21,Kara,,0,0,0,,{\kf10}an {\kf42}octopus {\kf26}detects\N {\kf60}prey {\kf38}chemicals
+Dialogue: 0,0:00:26.21,0:00:27.55,Kara,,0,0,0,,{\kf48}through {\kf16}its\N {\kf60}suckers. {\kf10}touch
+Dialogue: 0,0:00:28.05,0:00:30.13,Kara,,0,0,0,,{\kf35}guides {\kf27}the {\kf21}grab\N {\kf40}before {\kf28}any {\kf57}bite.
+Dialogue: 0,0:00:30.64,0:00:32.73,Kara,,0,0,0,,{\kf10}your {\kf22}skin {\kf54}hides {\kf14}a\N {\kf38}quieter {\kf70}version.
+Dialogue: 0,0:00:33.16,0:00:35.00,Kara,,0,0,0,,{\kf22}skin {\kf34}cells {\kf36}carry\N {\kf49}bitter {\kf43}receptors
+Dialogue: 0,0:00:35.00,0:00:37.00,Kara,,0,0,0,,{\kf44}from {\kf13}the {\kf36}same\N {\kf64}family {\kf18}your {\kf25}tongue
+Dialogue: 0,0:00:37.00,0:00:39.66,Kara,,0,0,0,,{\kf74}uses.{\kf46} {\kf43}harmful\N {\kf40}compounds {\kf64}trip
+Dialogue: 0,0:00:39.66,0:00:40.95,Kara,,0,0,0,,{\kf32}those {\kf96}receptors.
+Dialogue: 0,0:00:41.23,0:00:43.48,Kara,,0,0,0,,{\kf13}tiny {\kf40}pumps {\kf36}push\N{\kf21} {\kf49}compounds {\kf54}out {\kf12}of
+Dialogue: 0,0:00:43.48,0:00:45.55,Kara,,0,0,0,,{\kf12}the {\kf52}cell.{\kf59} {\kf10}your\N {\kf21}conscious {\kf52}mind
+Dialogue: 0,0:00:45.55,0:00:48.37,Kara,,0,0,0,,{\kf22}hears{\kf29} {\kf72}nothing.\N{\kf66} {\kf10}no {\kf83}flavour,
+Dialogue: 0,0:00:48.71,0:00:51.63,Kara,,0,0,0,,{\kf11}no {\kf71}warning,{\kf54} {\kf10}just\N {\kf56}silent {\kf91}defence.
+Dialogue: 0,0:00:52.22,0:00:53.77,Kara,,0,0,0,,{\kf11}now {\kf40}wire {\kf28}that\N {\kf36}defence {\kf28}to {\kf12}your
+Dialogue: 0,0:00:53.77,0:00:56.58,Kara,,0,0,0,,{\kf55}brain.{\kf46} {\kf39}soap{\kf15} {\kf10}would\N {\kf27}sting {\kf58}bitter {\kf32}through
+Dialogue: 0,0:00:56.58,0:00:57.42,Kara,,0,0,0,,{\kf13}your {\kf71}fingers.
+Dialogue: 0,0:00:57.77,0:00:59.60,Kara,,0,0,0,,{\kf10}a {\kf16}bitter {\kf41}coating\N {\kf32}could {\kf32}betray {\kf52}itself
+Dialogue: 0,0:00:59.60,0:01:01.34,Kara,,0,0,0,,{\kf27}through {\kf10}a\N {\kf80}handshake.{\kf46} {\kf12}closing
+Dialogue: 0,0:01:01.34,0:01:03.14,Kara,,0,0,0,,{\kf30}your {\kf26}mouth {\kf25}would\N {\kf31}save {\kf68}nothing,
+Dialogue: 0,0:01:03.67,0:01:05.70,Kara,,0,0,0,,{\kf11}because {\kf36}skin {\kf30}has\N {\kf34}no {\kf58}eyelid {\kf10}to {\kf24}shut
+Dialogue: 0,0:01:05.70,0:01:08.03,Kara,,0,0,0,,{\kf30}taste {\kf58}away,{\kf50} {\kf10}even\N {\kf24}while {\kf20}you {\kf41}sleep.
