@@ -1,0 +1,294 @@
+{
+ "34r-01": {
+  "still": "04f",
+  "start": 0.0,
+  "span": 4.58,
+  "frames": 147,
+  "zoom": 0.028,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-02": {
+  "still": "01a",
+  "start": 4.58,
+  "span": 1.95,
+  "frames": 68,
+  "zoom": -0.02,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-03": {
+  "still": "01d",
+  "start": 6.53,
+  "span": 1.57,
+  "frames": 57,
+  "zoom": 0.026,
+  "kinds": [
+   "drift"
+  ],
+  "glows": 0
+ },
+ "34r-04": {
+  "still": "01c",
+  "start": 8.1,
+  "span": 4.56,
+  "frames": 147,
+  "zoom": 0.024,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 0
+ },
+ "34r-05": {
+  "still": "01e",
+  "start": 12.66,
+  "span": 3.03,
+  "frames": 101,
+  "zoom": -0.018,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-06": {
+  "still": "01f",
+  "start": 15.69,
+  "span": 1.89,
+  "frames": 67,
+  "zoom": 0.028,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-07": {
+  "still": "01g",
+  "start": 17.58,
+  "span": 4.14,
+  "frames": 134,
+  "zoom": 0.03,
+  "kinds": [
+   "motes",
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-08": {
+  "still": "02a",
+  "start": 21.72,
+  "span": 3.32,
+  "frames": 110,
+  "zoom": -0.022,
+  "kinds": [
+   "beam"
+  ],
+  "glows": 0
+ },
+ "34r-09": {
+  "still": "02c",
+  "start": 25.04,
+  "span": 2.25,
+  "frames": 78,
+  "zoom": 0.028,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 1
+ },
+ "34r-10": {
+  "still": "02b",
+  "start": 27.29,
+  "span": 1.85,
+  "frames": 66,
+  "zoom": -0.016,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-11": {
+  "still": "02d",
+  "start": 29.14,
+  "span": 1.37,
+  "frames": 51,
+  "zoom": 0.022,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-12": {
+  "still": "02e",
+  "start": 30.51,
+  "span": 1.19,
+  "frames": 46,
+  "zoom": 0.026,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-13": {
+  "still": "02f",
+  "start": 31.7,
+  "span": 0.85,
+  "frames": 36,
+  "zoom": -0.02,
+  "kinds": [
+   "drift",
+   "drift"
+  ],
+  "glows": 0
+ },
+ "34r-14": {
+  "still": "03a",
+  "start": 32.55,
+  "span": 2.89,
+  "frames": 97,
+  "zoom": -0.018,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-15": {
+  "still": "03b",
+  "start": 35.44,
+  "span": 4.78,
+  "frames": 153,
+  "zoom": 0.018,
+  "kinds": [
+   "motes",
+   "drift"
+  ],
+  "glows": 0
+ },
+ "34r-16": {
+  "still": "03c",
+  "start": 40.22,
+  "span": 2.17,
+  "frames": 75,
+  "zoom": -0.026,
+  "kinds": [
+   "fall",
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-17": {
+  "still": "03d",
+  "start": 42.39,
+  "span": 1.32,
+  "frames": 50,
+  "zoom": 0.028,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-18": {
+  "still": "04a",
+  "start": 43.71,
+  "span": 2.37,
+  "frames": 81,
+  "zoom": 0.022,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-19": {
+  "still": "04b",
+  "start": 46.08,
+  "span": 1.46,
+  "frames": 54,
+  "zoom": -0.018,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-20": {
+  "still": "04c",
+  "start": 47.54,
+  "span": 2.69,
+  "frames": 91,
+  "zoom": 0.026,
+  "kinds": [
+   "motes",
+   "drift"
+  ],
+  "glows": 0
+ },
+ "34r-21": {
+  "still": "04d",
+  "start": 50.23,
+  "span": 2.26,
+  "frames": 78,
+  "zoom": -0.024,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 1
+ },
+ "34r-22": {
+  "still": "04e",
+  "start": 52.49,
+  "span": 1.0,
+  "frames": 40,
+  "zoom": 0.024,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-23": {
+  "still": "04f",
+  "start": 53.49,
+  "span": 3.26,
+  "frames": 108,
+  "zoom": -0.022,
+  "kinds": [
+   "fall"
+  ],
+  "glows": 0
+ },
+ "34r-24": {
+  "still": "05a",
+  "start": 56.75,
+  "span": 2.33,
+  "frames": 80,
+  "zoom": 0.028,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-25": {
+  "still": "05b",
+  "start": 59.08,
+  "span": 1.89,
+  "frames": 67,
+  "zoom": -0.02,
+  "kinds": [
+   "drift",
+   "motes"
+  ],
+  "glows": 0
+ },
+ "34r-26": {
+  "still": "04g",
+  "start": 60.97,
+  "span": 2.09,
+  "frames": 73,
+  "zoom": 0.02,
+  "kinds": [
+   "motes"
+  ],
+  "glows": 0
+ }
+}
