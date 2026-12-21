@@ -1,0 +1,266 @@
+{
+ "30r-s01": {
+  "frames": 33,
+  "start": 0.0,
+  "span": 0.78,
+  "still": "stills/final/01d.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.025,
+  "glows": 0
+ },
+ "30r-s02": {
+  "frames": 110,
+  "start": 0.78,
+  "span": 3.35,
+  "still": "stills/final/01b.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.008,
+  "glows": 0
+ },
+ "30r-s03": {
+  "frames": 59,
+  "start": 4.13,
+  "span": 1.63,
+  "still": "stills/final/01c.png",
+  "kinds": [
+   "fall"
+  ],
+  "zoom": 0.012,
+  "glows": 0
+ },
+ "30r-s04": {
+  "frames": 68,
+  "start": 5.76,
+  "span": 1.95,
+  "still": "stills/final/01a.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": -0.012,
+  "glows": 0
+ },
+ "30r-s05": {
+  "frames": 108,
+  "start": 7.71,
+  "span": 3.27,
+  "still": "stills/final/02a.png",
+  "kinds": [
+   "fall"
+  ],
+  "zoom": 0.01,
+  "glows": 0
+ },
+ "30r-s06": {
+  "frames": 113,
+  "start": 10.98,
+  "span": 3.42,
+  "still": "stills/final/02c.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.02,
+  "glows": 0
+ },
+ "30r-s07": {
+  "frames": 78,
+  "start": 14.4,
+  "span": 2.25,
+  "still": "stills/final/02e.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.018,
+  "glows": 1
+ },
+ "30r-s08": {
+  "frames": 54,
+  "start": 16.65,
+  "span": 1.46,
+  "still": "stills/final/02d.png",
+  "kinds": [
+   "embers"
+  ],
+  "zoom": -0.02,
+  "glows": 0
+ },
+ "30r-s09": {
+  "frames": 129,
+  "start": 18.11,
+  "span": 3.97,
+  "still": "stills/final/01e.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.014,
+  "glows": 0
+ },
+ "30r-s10": {
+  "frames": 131,
+  "start": 22.08,
+  "span": 4.04,
+  "still": "stills/revamp/03d-crop.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.022,
+  "glows": 0
+ },
+ "30r-s11": {
+  "frames": 92,
+  "start": 26.12,
+  "span": 2.74,
+  "still": "stills/final/03a.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.01,
+  "glows": 0
+ },
+ "30r-s12": {
+  "frames": 95,
+  "start": 28.86,
+  "span": 2.82,
+  "still": "stills/revamp/03a-crop.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.018,
+  "glows": 0
+ },
+ "30r-s13": {
+  "frames": 70,
+  "start": 31.68,
+  "span": 2.0,
+  "still": "stills/final/03b.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": -0.008,
+  "glows": 0
+ },
+ "30r-s14": {
+  "frames": 53,
+  "start": 33.68,
+  "span": 1.42,
+  "still": "stills/final/03c.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": -0.01,
+  "glows": 0
+ },
+ "30r-s15": {
+  "frames": 50,
+  "start": 35.1,
+  "span": 1.33,
+  "still": "stills/final/01a.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": -0.016,
+  "glows": 0
+ },
+ "30r-s16": {
+  "frames": 84,
+  "start": 36.43,
+  "span": 2.45,
+  "still": "stills/final/04a.png",
+  "kinds": [
+   "rise"
+  ],
+  "zoom": 0.008,
+  "glows": 1
+ },
+ "30r-s17": {
+  "frames": 128,
+  "start": 38.88,
+  "span": 3.92,
+  "still": "stills/final/04c.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.02,
+  "glows": 0
+ },
+ "30r-s18": {
+  "frames": 88,
+  "start": 42.8,
+  "span": 2.6,
+  "still": "stills/final/04b.png",
+  "kinds": [
+   "rise"
+  ],
+  "zoom": 0.012,
+  "glows": 0
+ },
+ "30r-s19": {
+  "frames": 73,
+  "start": 45.4,
+  "span": 2.1,
+  "still": "stills/revamp/04b-crop.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.016,
+  "glows": 0
+ },
+ "30r-s20": {
+  "frames": 61,
+  "start": 47.5,
+  "span": 1.7,
+  "still": "stills/final/04d.png",
+  "kinds": [
+   "embers"
+  ],
+  "zoom": 0.016,
+  "glows": 0
+ },
+ "30r-s21": {
+  "frames": 116,
+  "start": 49.2,
+  "span": 3.55,
+  "still": "stills/final/04e.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.014,
+  "glows": 0
+ },
+ "30r-s22": {
+  "frames": 132,
+  "start": 52.75,
+  "span": 4.07,
+  "still": "stills/final/04f.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.024,
+  "glows": 0
+ },
+ "30r-s23": {
+  "frames": 107,
+  "start": 56.82,
+  "span": 3.23,
+  "still": "stills/final/05a.png",
+  "kinds": [
+   "rise"
+  ],
+  "zoom": -0.014,
+  "glows": 0
+ },
+ "30r-s24": {
+  "frames": 73,
+  "start": 60.05,
+  "span": 2.1,
+  "still": "stills/final/05b.png",
+  "kinds": [
+   "drift"
+  ],
+  "zoom": 0.01,
+  "glows": 1
+ }
+}
