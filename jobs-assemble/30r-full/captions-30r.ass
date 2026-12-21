@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.56,Kara,,0,0,0,,{\kf20}swing {\kf12}a {\kf24}sword,
+Dialogue: 0,0:00:01.00,0:00:02.32,Kara,,0,0,0,,{\kf16}no {\kf42}stirrup {\kf12}loops\N {\kf26}for {\kf10}your {\kf26}feet:
+Dialogue: 0,0:00:02.88,0:00:04.76,Kara,,0,0,0,,{\kf10}what {\kf10}if {\kf10}they {\kf14}never\N {\kf46}existed?{\kf70} {\kf28}riders
+Dialogue: 0,0:00:04.76,0:00:07.38,Kara,,0,0,0,,{\kf24}rode {\kf32}without {\kf24}them\N {\kf20}for {\kf102}4,300 {\kf60}years.
+Dialogue: 0,0:00:08.04,0:00:09.26,Kara,,0,0,0,,{\kf10}day {\kf20}one,\N{\kf66} {\kf10}first {\kf16}evidence:
+Dialogue: 0,0:00:09.94,0:00:11.64,Kara,,0,0,0,,{\kf22}china,{\kf44} {\kf38}302 {\kf66}ad,
+Dialogue: 0,0:00:12.34,0:00:13.90,Kara,,0,0,0,,{\kf10}a {\kf24}climbing {\kf36}loop\N {\kf18}on {\kf10}a {\kf58}figurine,
+Dialogue: 0,0:00:14.22,0:00:15.96,Kara,,0,0,0,,{\kf18}20 {\kf30}years {\kf36}before\N {\kf76}nanjing's {\kf14}riding
+Dialogue: 0,0:00:15.96,0:00:17.62,Kara,,0,0,0,,{\kf40}pair.{\kf58} {\kf24}erase\N {\kf26}the {\kf18}invention.
+Dialogue: 0,0:00:18.60,0:00:19.56,Kara,,0,0,0,,{\kf10}one {\kf22}season\N {\kf34}after {\kf30}that,
+Dialogue: 0,0:00:20.10,0:00:21.48,Kara,,0,0,0,,{\kf10}mounting {\kf28}stays\N {\kf40}harder {\kf32}without {\kf28}that
+Dialogue: 0,0:00:21.48,0:00:22.92,Kara,,0,0,0,,{\kf28}step.{\kf64} {\kf10}at {\kf10}a {\kf32}gallop,
+Dialogue: 0,0:00:23.28,0:00:24.32,Kara,,0,0,0,,{\kf12}you {\kf22}brace {\kf24}the\N {\kf24}sword {\kf22}swing
+Dialogue: 0,0:00:24.32,0:00:24.92,Kara,,0,0,0,,{\kf36}through {\kf24}hips,
+Dialogue: 0,0:00:25.46,0:00:27.82,Kara,,0,0,0,,{\kf28}thighs.{\kf76} {\kf10}a {\kf18}century\N {\kf40}after {\kf40}erasing {\kf24}them,
+Dialogue: 0,0:00:28.28,0:00:30.16,Kara,,0,0,0,,{\kf20}chinese {\kf38}cavalry\N {\kf50}swings, {\kf80}charges
+Dialogue: 0,0:00:30.16,0:00:31.40,Kara,,0,0,0,,{\kf34}with {\kf22}no\N {\kf30}planted {\kf38}foot.
+Dialogue: 0,0:00:31.96,0:00:33.42,Kara,,0,0,0,,{\kf10}the {\kf14}loops {\kf48}avar\N {\kf44}horsemen {\kf30}carried
+Dialogue: 0,0:00:33.42,0:00:36.12,Kara,,0,0,0,,{\kf26}into {\kf32}europe {\kf20}in {\kf10}the\N {\kf80}560s {\kf54}never {\kf48}arrive.
+Dialogue: 0,0:00:36.74,0:00:37.28,Kara,,0,0,0,,{\kf10}in {\kf10}our {\kf34}world,
+Dialogue: 0,0:00:37.68,0:00:39.56,Kara,,0,0,0,,{\kf18}one {\kf34}historian\N {\kf50}argued {\kf18}in {\kf68}1962:
+Dialogue: 0,0:00:40.38,0:00:41.88,Kara,,0,0,0,,{\kf46}stirrups {\kf18}enabled\N {\kf30}the {\kf30}lance {\kf26}tucked
+Dialogue: 0,0:00:41.88,0:00:42.58,Kara,,0,0,0,,{\kf28}under {\kf18}the {\kf24}arm,
+Dialogue: 0,0:00:43.02,0:00:44.34,Kara,,0,0,0,,{\kf34}mounted {\kf24}service\N {\kf36}grew {\kf38}costly,
+Dialogue: 0,0:00:44.98,0:00:45.68,Kara,,0,0,0,,{\kf26}rulers {\kf16}paid {\kf28}knights
+Dialogue: 0,0:00:45.68,0:00:47.98,Kara,,0,0,0,,{\kf26}with {\kf28}land,\N{\kf52} {\kf52}feudalism.{\kf48} {\kf24}others
+Dialogue: 0,0:00:47.98,0:00:50.02,Kara,,0,0,0,,{\kf34}answered {\kf32}with\N {\kf22}rome,{\kf68} {\kf48}cavalry
+Dialogue: 0,0:00:50.02,0:00:52.44,Kara,,0,0,0,,{\kf18}before {\kf44}302,{\kf98} {\kf22}no\N {\kf48}stirrups {\kf12}needed.
+Dialogue: 0,0:00:53.06,0:00:54.56,Kara,,0,0,0,,{\kf16}that {\kf24}enabled {\kf46}lance\N {\kf24}became {\kf40}common
+Dialogue: 0,0:00:54.56,0:00:56.46,Kara,,0,0,0,,{\kf44}only {\kf24}centuries {\kf58}after\N {\kf48}stirrups {\kf16}reached
+Dialogue: 0,0:00:56.46,0:00:58.38,Kara,,0,0,0,,{\kf36}europe. {\kf22}stirrups\N {\kf98}created {\kf36}neither
+Dialogue: 0,0:00:58.38,0:01:00.44,Kara,,0,0,0,,{\kf34}cavalry {\kf54}nor\N {\kf58}feudalism,{\kf42} {\kf18}they
+Dialogue: 0,0:01:00.44,0:01:01.90,Kara,,0,0,0,,{\kf16}gave {\kf30}feet {\kf12}a {\kf22}floor\N {\kf16}to {\kf28}stand {\kf22}on.
