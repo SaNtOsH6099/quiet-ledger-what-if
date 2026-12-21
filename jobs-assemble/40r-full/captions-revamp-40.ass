@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:02.68,Kara,,0,0,0,,{\kf60}27 {\kf52}kilometres {\kf44}wide\N{\kf56} {\kf18}roughly {\kf12}the {\kf20}pupil
+Dialogue: 0,0:00:02.68,0:00:04.26,Kara,,0,0,0,,{\kf46}opening {\kf18}your {\kf28}eye\N {\kf22}would {\kf14}need {\kf14}to {\kf16}see
+Dialogue: 0,0:00:04.26,0:00:06.18,Kara,,0,0,0,,{\kf36}radio {\kf28}waves\N {\kf38}sharply {\kf90}because
+Dialogue: 0,0:00:06.18,0:00:07.70,Kara,,0,0,0,,{\kf14}the {\kf32}opening {\kf22}must\N {\kf38}scale {\kf34}with {\kf12}the
+Dialogue: 0,0:00:07.70,0:00:10.00,Kara,,0,0,0,,{\kf22}wavelength{\kf80} {\kf28}visible\N {\kf26}light {\kf34}measures {\kf40}only
+Dialogue: 0,0:00:10.00,0:00:11.54,Kara,,0,0,0,,{\kf18}a {\kf16}few {\kf34}hundred\N {\kf44}nanometres {\kf42}from
+Dialogue: 0,0:00:11.54,0:00:13.94,Kara,,0,0,0,,{\kf24}crest {\kf28}to {\kf30}crest\N{\kf70} {\kf18}while {\kf20}one {\kf12}FM {\kf38}wave
+Dialogue: 0,0:00:13.94,0:00:16.52,Kara,,0,0,0,,{\kf38}stretches {\kf32}about {\kf32}3\N {\kf30}metres{\kf52} {\kf26}roughly {\kf48}5
+Dialogue: 0,0:00:16.52,0:00:18.62,Kara,,0,0,0,,{\kf26}million {\kf36}times\N {\kf40}longer{\kf62} {\kf14}so {\kf18}keep {\kf14}a
+Dialogue: 0,0:00:18.62,0:00:20.74,Kara,,0,0,0,,{\kf58}human-sized\N {\kf44}opening{\kf64} {\kf16}gain {\kf30}radio
+Dialogue: 0,0:00:20.74,0:00:23.32,Kara,,0,0,0,,{\kf40}sight{\kf60} {\kf32}lose {\kf24}the\N {\kf54}sharpness{\kf26} {\kf22}watch
+Dialogue: 0,0:00:23.32,0:00:25.98,Kara,,0,0,0,,{\kf24}the {\kf24}dark {\kf32}fill {\kf26}with\N {\kf34}signals{\kf77} {\kf49}broadcast
+Dialogue: 0,0:00:25.98,0:00:27.86,Kara,,0,0,0,,{\kf42}towers {\kf24}stand\N {\kf30}out {\kf22}like {\kf70}lanterns
+Dialogue: 0,0:00:28.18,0:00:29.68,Kara,,0,0,0,,{\kf34}phones {\kf42}blink {\kf18}when\N {\kf28}they {\kf28}transmit
+Dialogue: 0,0:00:30.48,0:00:31.96,Kara,,0,0,0,,{\kf58}satellites {\kf18}that\N {\kf38}transmit {\kf34}cross
+Dialogue: 0,0:00:31.96,0:00:34.82,Kara,,0,0,0,,{\kf64}overhead {\kf18}in {\kf24}slow\N {\kf64}halos{\kf34} {\kf52}plaster {\kf30}walls
+Dialogue: 0,0:00:34.82,0:00:37.44,Kara,,0,0,0,,{\kf38}turn {\kf36}faintly {\kf70}glassy\N{\kf32} {\kf30}metal {\kf24}blocks {\kf32}the
+Dialogue: 0,0:00:37.44,0:00:39.46,Kara,,0,0,0,,{\kf22}direct {\kf36}path{\kf48} {\kf24}leaving\N {\kf18}a {\kf28}shadow {\kf26}that
+Dialogue: 0,0:00:39.46,0:00:41.48,Kara,,0,0,0,,{\kf20}leaks {\kf36}around {\kf22}its\N {\kf30}edges{\kf58} {\kf16}yet {\kf20}every
+Dialogue: 0,0:00:41.48,0:00:44.20,Kara,,0,0,0,,{\kf36}edge {\kf34}melts{\kf72} {\kf16}long\N {\kf36}waves {\kf40}bend {\kf38}around
+Dialogue: 0,0:00:44.20,0:00:46.58,Kara,,0,0,0,,{\kf32}corners{\kf74} {\kf22}small\N {\kf34}details {\kf42}drown {\kf34}in
+Dialogue: 0,0:00:46.58,0:00:49.78,Kara,,0,0,0,,{\kf30}fog{\kf82} {\kf38}faces {\kf28}melt {\kf18}into\N {\kf38}broad {\kf44}soft {\kf42}shapes
+Dialogue: 0,0:00:50.38,0:00:52.40,Kara,,0,0,0,,{\kf50}overhead {\kf20}the {\kf14}Milky\N {\kf40}Way {\kf44}glows {\kf18}as {\kf16}a
+Dialogue: 0,0:00:52.40,0:00:54.54,Kara,,0,0,0,,{\kf16}broad {\kf44}radio {\kf30}band\N{\kf48} {\kf36}leaving {\kf22}the {\kf18}night
+Dialogue: 0,0:00:54.54,0:00:57.30,Kara,,0,0,0,,{\kf30}sky {\kf48}far {\kf30}from {\kf30}empty\N{\kf58} {\kf16}yet {\kf22}every {\kf42}radio
+Dialogue: 0,0:00:57.30,0:00:58.76,Kara,,0,0,0,,{\kf26}colour {\kf26}you {\kf16}have\N {\kf18}seen {\kf38}here {\kf22}was
+Dialogue: 0,0:00:58.76,0:01:01.06,Kara,,0,0,0,,{\kf34}invented {\kf34}for {\kf12}your\N {\kf34}eyes{\kf44} {\kf46}because {\kf26}radio
+Dialogue: 0,0:01:01.06,0:01:03.34,Kara,,0,0,0,,{\kf36}waves {\kf42}arrive {\kf30}with\N {\kf22}no {\kf26}visible {\kf52}colour {\kf20}of
+Dialogue: 0,0:01:03.34,0:01:03.76,Kara,,0,0,0,,{\kf16}their {\kf26}own
