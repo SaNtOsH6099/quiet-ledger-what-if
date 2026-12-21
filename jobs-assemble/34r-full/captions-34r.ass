@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.10,Kara,,0,0,0,,{\kf10}no {\kf94}handkerchief,
+Dialogue: 0,0:00:01.10,0:00:01.94,Kara,,0,0,0,,{\kf10}nose {\kf74}running,
+Dialogue: 0,0:00:01.94,0:00:03.29,Kara,,0,0,0,,{\kf15}sleeve {\kf37}takes\N {\kf25}the {\kf58}sneeze,
+Dialogue: 0,0:00:03.63,0:00:04.43,Kara,,0,0,0,,{\kf10}life {\kf17}without {\kf53}one:
+Dialogue: 0,0:00:04.88,0:00:06.44,Kara,,0,0,0,,{\kf10}for {\kf10}nearly\N {\kf79}3,000 {\kf57}years,
+Dialogue: 0,0:00:06.79,0:00:08.04,Kara,,0,0,0,,{\kf11}cloth {\kf44}did\N {\kf12}the {\kf57}catching,
+Dialogue: 0,0:00:08.46,0:00:10.63,Kara,,0,0,0,,{\kf14}chinese {\kf46}statues\N {\kf52}around {\kf80}1,000 {\kf24}bc
+Dialogue: 0,0:00:10.63,0:00:12.50,Kara,,0,0,0,,{\kf54}wear {\kf24}cloth\N {\kf44}against {\kf27}the {\kf38}sun,
+Dialogue: 0,0:00:12.97,0:00:14.30,Kara,,0,0,0,,{\kf10}roman {\kf37}poet\N {\kf64}catullus {\kf22}threatened
+Dialogue: 0,0:00:14.30,0:00:16.94,Kara,,0,0,0,,{\kf54}300 {\kf60}lines {\kf42}over {\kf10}a\N {\kf28}stolen {\kf70}keepsake
+Dialogue: 0,0:00:16.94,0:00:19.13,Kara,,0,0,0,,{\kf46}cloth,{\kf59} {\kf10}romans\N {\kf35}called {\kf68}cloths
+Dialogue: 0,0:00:19.13,0:00:21.83,Kara,,0,0,0,,{\kf89}sudaria,{\kf42} {\kf16}sweat\N {\kf59}cloths {\kf10}in {\kf55}latin,
+Dialogue: 0,0:00:22.03,0:00:23.52,Kara,,0,0,0,,{\kf69}france, {\kf10}the\N {\kf14}story {\kf56}goes,
+Dialogue: 0,0:00:23.95,0:00:27.17,Kara,,0,0,0,,{\kf10}turned {\kf29}shape {\kf22}into\N {\kf30}law {\kf28}on {\kf48}2 {\kf22}june {\kf133}1785,
+Dialogue: 0,0:00:27.80,0:00:29.46,Kara,,0,0,0,,{\kf10}when {\kf10}louis {\kf20}the {\kf73}16th\N {\kf31}decreed {\kf22}french
+Dialogue: 0,0:00:29.46,0:00:31.09,Kara,,0,0,0,,{\kf84}handkerchiefs{\kf31} {\kf10}must\N {\kf12}be {\kf25}square,
+Dialogue: 0,0:00:31.09,0:00:32.98,Kara,,0,0,0,,{\kf32}length {\kf54}matching\N {\kf35}width,{\kf59} {\kf10}some
+Dialogue: 0,0:00:32.98,0:00:33.38,Kara,,0,0,0,,{\kf40}victorian
+Dialogue: 0,0:00:33.38,0:00:35.91,Kara,,0,0,0,,{\kf88}schoolchildren\N {\kf32}carried {\kf65}2,{\kf57} {\kf10}1
+Dialogue: 0,0:00:35.91,0:00:37.34,Kara,,0,0,0,,{\kf18}clean {\kf30}white {\kf33}square\N {\kf33}to {\kf16}show {\kf14}the
+Dialogue: 0,0:00:37.34,0:00:39.43,Kara,,0,0,0,,{\kf52}teacher,{\kf43} {\kf10}1 {\kf23}plain\N {\kf34}cloth {\kf32}for {\kf15}blowing
+Dialogue: 0,0:00:39.43,0:00:41.39,Kara,,0,0,0,,{\kf76}noses,{\kf42} {\kf10}then {\kf10}the\N {\kf14}trenches {\kf34}of {\kf10}the
+Dialogue: 0,0:00:41.39,0:00:42.94,Kara,,0,0,0,,{\kf20}first {\kf28}world {\kf34}war\N {\kf32}broke {\kf23}the {\kf18}cloth
+Dialogue: 0,0:00:42.94,0:00:46.60,Kara,,0,0,0,,{\kf65}trade,{\kf55} {\kf29}kleenex\N {\kf38}arrived {\kf26}in {\kf57}1924 {\kf49}as{\kf37} {\kf11}a
+Dialogue: 0,0:00:46.60,0:00:47.44,Kara,,0,0,0,,{\kf22}makeup {\kf62}remover,
+Dialogue: 0,0:00:47.87,0:00:48.96,Kara,,0,0,0,,{\kf13}customers {\kf40}wrote\N {\kf24}about {\kf32}blowing
+Dialogue: 0,0:00:48.96,0:00:50.11,Kara,,0,0,0,,{\kf40}noses {\kf75}instead,
+Dialogue: 0,0:00:50.63,0:00:52.34,Kara,,0,0,0,,{\kf10}by {\kf27}1930 {\kf48}it {\kf22}became\N {\kf18}the {\kf46}handkerchief
+Dialogue: 0,0:00:52.34,0:00:53.42,Kara,,0,0,0,,{\kf24}you {\kf13}can\N {\kf21}throw {\kf49}away,
+Dialogue: 0,0:00:53.91,0:00:55.28,Kara,,0,0,0,,{\kf14}don't {\kf20}carry {\kf12}a {\kf22}cold\N {\kf20}in {\kf10}your {\kf39}pocket,
+Dialogue: 0,0:00:55.28,0:00:56.62,Kara,,0,0,0,,{\kf10}the{\kf49} {\kf14}ads {\kf62}warned,
+Dialogue: 0,0:00:57.08,0:00:58.90,Kara,,0,0,0,,{\kf10}a {\kf13}king {\kf26}in {\kf10}a {\kf26}story\N {\kf38}squared {\kf18}the {\kf41}cloth,
+Dialogue: 0,0:00:59.44,0:01:00.76,Kara,,0,0,0,,{\kf10}a {\kf14}makeup {\kf44}remover\N {\kf31}replaced {\kf33}it,
+Dialogue: 0,0:01:01.30,0:01:02.83,Kara,,0,0,0,,{\kf10}paper {\kf31}takes\N {\kf34}every {\kf34}hit {\kf18}for {\kf26}you.
