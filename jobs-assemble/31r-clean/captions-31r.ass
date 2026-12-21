@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.39,Kara,,0,0,0,,{\kf10}your {\kf17}tie\N {\kf28}looks {\kf78}harmless,
+Dialogue: 0,0:00:01.64,0:00:02.55,Kara,,0,0,0,,{\kf10}pure {\kf81}status,
+Dialogue: 0,0:00:02.55,0:00:03.88,Kara,,0,0,0,,{\kf18}right?{\kf43} {\kf10}your {\kf18}brain\N {\kf21}may {\kf23}disagree
+Dialogue: 0,0:00:03.88,0:00:06.28,Kara,,0,0,0,,{\kf34}with {\kf35}that.{\kf41} {\kf10}it {\kf14}began\N {\kf24}as {\kf10}a {\kf50}soldier's {\kf22}cloth
+Dialogue: 0,0:00:06.28,0:00:07.75,Kara,,0,0,0,,{\kf33}in {\kf10}the {\kf104}1630s,
+Dialogue: 0,0:00:08.10,0:00:09.79,Kara,,0,0,0,,{\kf16}croatian {\kf38}troops\N {\kf36}knotting {\kf66}scarves {\kf13}to
+Dialogue: 0,0:00:09.79,0:00:10.82,Kara,,0,0,0,,{\kf15}hold {\kf48}collars {\kf40}shut,
+Dialogue: 0,0:00:11.43,0:00:12.83,Kara,,0,0,0,,{\kf10}paris {\kf29}renamed\N {\kf28}that {\kf50}neckcloth {\kf23}the
+Dialogue: 0,0:00:12.83,0:00:15.21,Kara,,0,0,0,,{\kf62}cravat,{\kf42} {\kf66}louis xiv\N {\kf34}made {\kf14}it {\kf20}court
+Dialogue: 0,0:00:15.21,0:00:17.76,Kara,,0,0,0,,{\kf69}fashion,{\kf76} {\kf31}charles ii\N {\kf50}carried {\kf18}it {\kf12}to
+Dialogue: 0,0:00:17.76,0:00:19.18,Kara,,0,0,0,,{\kf24}england {\kf22}in {\kf96}1660.
+Dialogue: 0,0:00:19.66,0:00:21.32,Kara,,0,0,0,,{\kf10}the {\kf13}cloth {\kf26}narrowed\N {\kf44}over {\kf73}centuries,
+Dialogue: 0,0:00:21.97,0:00:23.44,Kara,,0,0,0,,{\kf10}jesse {\kf53}langsdorf's\N {\kf26}diagonal {\kf44}cut {\kf14}in
+Dialogue: 0,0:00:23.44,0:00:26.55,Kara,,0,0,0,,{\kf54}1922 {\kf56}made {\kf30}3 {\kf36}pieces\N {\kf28}resist {\kf33}the {\kf74}twist,
+Dialogue: 0,0:00:26.82,0:00:28.08,Kara,,0,0,0,,{\kf10}the {\kf10}knot {\kf20}you {\kf32}cinch\N {\kf18}in {\kf12}your {\kf24}morning
+Dialogue: 0,0:00:28.08,0:00:30.07,Kara,,0,0,0,,{\kf58}mirror.{\kf42} {\kf21}cinch {\kf10}it\N {\kf22}tight, {\kf47}though,
+Dialogue: 0,0:00:30.50,0:00:31.44,Kara,,0,0,0,,{\kf10}the {\kf13}story {\kf71}changes:
+Dialogue: 0,0:00:31.84,0:00:35.10,Kara,,0,0,0,,{\kf10}1 {\kf32}small {\kf74}2018 {\kf68}study\N {\kf40}scanned {\kf44}15 {\kf58}healthy
+Dialogue: 0,0:00:35.10,0:00:36.44,Kara,,0,0,0,,{\kf30}young {\kf30}men {\kf16}in\N {\kf24}windsor {\kf34}knots
+Dialogue: 0,0:00:36.44,0:00:38.52,Kara,,0,0,0,,{\kf25}tightened{\kf48} {\kf33}to\N {\kf25}slight {\kf77}discomfort,
+Dialogue: 0,0:00:39.06,0:00:40.73,Kara,,0,0,0,,{\kf22}15 {\kf30}more {\kf20}in\N {\kf16}open {\kf79}collars,
+Dialogue: 0,0:00:41.15,0:00:43.68,Kara,,0,0,0,,{\kf10}brain {\kf33}blood {\kf27}flow\N {\kf28}fell {\kf136}7.5% {\kf19}on
+Dialogue: 0,0:00:43.68,0:00:45.22,Kara,,0,0,0,,{\kf31}average {\kf32}from\N {\kf26}baseline {\kf39}in {\kf11}the {\kf15}tie
+Dialogue: 0,0:00:45.22,0:00:48.70,Kara,,0,0,0,,{\kf46}group,{\kf66} {\kf10}5 {\kf27}men {\kf18}past\N {\kf87}10%{\kf38} {\kf14}open {\kf43}collars
+Dialogue: 0,0:00:48.70,0:00:49.42,Kara,,0,0,0,,{\kf72}unchanged.
+Dialogue: 0,0:00:49.91,0:00:50.58,Kara,,0,0,0,,{\kf23}neck-vein\N {\kf44}compression
+Dialogue: 0,0:00:50.58,0:00:51.56,Kara,,0,0,0,,{\kf30}is {\kf68}suspected,
+Dialogue: 0,0:00:52.16,0:00:52.92,Kara,,0,0,0,,{\kf41}mechanism\N {\kf36}unresolved,
+Dialogue: 0,0:00:52.92,0:00:55.02,Kara,,0,0,0,,{\kf52}within{\kf31} {\kf33}normal\N {\kf36}limits {\kf28}for {\kf30}them,
+Dialogue: 0,0:00:55.48,0:00:56.57,Kara,,0,0,0,,{\kf10}no {\kf19}proven\N {\kf28}harm {\kf52}there,
+Dialogue: 0,0:00:56.98,0:00:58.31,Kara,,0,0,0,,{\kf10}not {\kf10}just\N {\kf35}decoration {\kf78}either:
+Dialogue: 0,0:00:58.73,0:00:59.96,Kara,,0,0,0,,{\kf10}a {\kf35}soldier's\N {\kf25}collar {\kf53}cloth,
+Dialogue: 0,0:01:00.35,0:01:01.98,Kara,,0,0,0,,{\kf21}polished {\kf24}into\N {\kf72}status,{\kf35} {\kf10}gripping
+Dialogue: 0,0:01:01.98,0:01:03.52,Kara,,0,0,0,,{\kf23}your {\kf28}throat {\kf28}when\N {\kf22}pulled {\kf24}tight {\kf30}each
+Dialogue: 0,0:01:03.52,0:01:03.88,Kara,,0,0,0,,{\kf36}day.
