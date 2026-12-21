@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.09,0:00:01.51,Kara,,0,0,0,,{\kf83}30,000 {\kf59}teeth:
+Dialogue: 0,0:00:02.00,0:00:04.08,Kara,,0,0,0,,{\kf16}some {\kf30}sharks {\kf52}spend\N {\kf32}near {\kf24}that {\kf22}many {\kf22}in {\kf10}a
+Dialogue: 0,0:00:04.08,0:00:06.47,Kara,,0,0,0,,{\kf67}lifetime,{\kf41} {\kf10}you\N {\kf10}get {\kf20}2 {\kf28}sets {\kf63}total,
+Dialogue: 0,0:00:06.91,0:00:09.48,Kara,,0,0,0,,{\kf10}a {\kf11}great {\kf33}white {\kf42}carries\N {\kf29}near {\kf40}300 {\kf38}at {\kf54}once,
+Dialogue: 0,0:00:09.91,0:00:11.85,Kara,,0,0,0,,{\kf19}forming {\kf44}spares\N {\kf73}included,{\kf48} {\kf10}rows
+Dialogue: 0,0:00:11.85,0:00:13.63,Kara,,0,0,0,,{\kf37}folded {\kf42}behind\N {\kf22}the {\kf22}front {\kf55}line,
+Dialogue: 0,0:00:14.04,0:00:15.62,Kara,,0,0,0,,{\kf10}each {\kf38}replacement\N {\kf70}queued {\kf20}before {\kf20}the
+Dialogue: 0,0:00:15.62,0:00:16.71,Kara,,0,0,0,,{\kf16}old {\kf22}one {\kf71}falls,
+Dialogue: 0,0:00:17.02,0:00:18.82,Kara,,0,0,0,,{\kf11}its {\kf47}tooth-making\N {\kf67}strip,{\kf32} {\kf10}the {\kf13}dental
+Dialogue: 0,0:00:18.82,0:00:20.81,Kara,,0,0,0,,{\kf46}lamina, {\kf25}never\N{\kf50} {\kf28}switches {\kf50}off,
+Dialogue: 0,0:00:21.41,0:00:23.46,Kara,,0,0,0,,{\kf19}yours {\kf44}did,{\kf42} {\kf12}20\N {\kf32}baby {\kf56}teeth,
+Dialogue: 0,0:00:23.96,0:00:25.55,Kara,,0,0,0,,{\kf10}up {\kf10}to {\kf40}32 {\kf50}adult {\kf48}teeth,
+Dialogue: 0,0:00:26.17,0:00:27.40,Kara,,0,0,0,,{\kf10}then {\kf10}that {\kf33}strip\N {\kf32}broke {\kf38}apart,
+Dialogue: 0,0:00:27.40,0:00:30.02,Kara,,0,0,0,,{\kf19}leaving{\kf44} {\kf31}no {\kf32}3rd {\kf36}set\N {\kf26}waiting {\kf74}underneath,
+Dialogue: 0,0:00:30.46,0:00:32.34,Kara,,0,0,0,,{\kf36}mammals {\kf28}likely\N {\kf46}traded {\kf24}the {\kf54}conveyor
+Dialogue: 0,0:00:32.34,0:00:33.22,Kara,,0,0,0,,{\kf16}for {\kf72}precision,
+Dialogue: 0,0:00:33.59,0:00:35.45,Kara,,0,0,0,,{\kf27}molars {\kf42}locking\N {\kf36}bump {\kf26}to {\kf55}groove,
+Dialogue: 0,0:00:35.81,0:00:37.64,Kara,,0,0,0,,{\kf29}grinding {\kf36}food {\kf24}a\N {\kf30}shifting {\kf42}row {\kf22}would
+Dialogue: 0,0:00:37.64,0:00:39.89,Kara,,0,0,0,,{\kf57}fumble,{\kf44} {\kf10}a {\kf14}shark\N {\kf57}shrugs {\kf11}off {\kf13}a {\kf19}broken
+Dialogue: 0,0:00:39.89,0:00:42.29,Kara,,0,0,0,,{\kf63}tooth,{\kf44} {\kf10}you {\kf12}guard\N {\kf28}that {\kf26}final {\kf35}set {\kf22}for
+Dialogue: 0,0:00:42.29,0:00:44.72,Kara,,0,0,0,,{\kf75}decades,{\kf67} {\kf10}scientists\N {\kf27}chase {\kf38}1 {\kf26}brake
+Dialogue: 0,0:00:44.72,0:00:46.66,Kara,,0,0,0,,{\kf47}protein {\kf38}holding\N {\kf24}tooth {\kf29}growth {\kf56}back,
+Dialogue: 0,0:00:47.03,0:00:50.01,Kara,,0,0,0,,{\kf88}usag-1,{\kf43} {\kf30}blocking {\kf12}it\N {\kf23}grew {\kf33}whole {\kf39}teeth {\kf30}in
+Dialogue: 0,0:00:50.01,0:00:51.22,Kara,,0,0,0,,{\kf17}mice {\kf28}born\N {\kf29}missing {\kf47}them,
+Dialogue: 0,0:00:51.66,0:00:53.01,Kara,,0,0,0,,{\kf10}extra {\kf36}teeth\N {\kf19}in {\kf70}ferrets,
+Dialogue: 0,0:00:53.50,0:00:55.22,Kara,,0,0,0,,{\kf12}30 {\kf28}kyoto {\kf46}volunteers\N {\kf67}finished {\kf19}a
+Dialogue: 0,0:00:55.22,0:00:57.22,Kara,,0,0,0,,{\kf67}safety-only {\kf36}trial\N {\kf25}of {\kf14}that {\kf58}blocker,
+Dialogue: 0,0:00:57.66,0:00:59.21,Kara,,0,0,0,,{\kf10}a {\kf17}2nd {\kf33}trial {\kf18}is\N {\kf31}recruiting {\kf46}24
+Dialogue: 0,0:00:59.21,0:01:01.41,Kara,,0,0,0,,{\kf69}children {\kf29}born\N {\kf38}missing {\kf33}many {\kf51}teeth,
+Dialogue: 0,0:01:02.10,0:01:04.17,Kara,,0,0,0,,{\kf10}yet {\kf24}no {\kf32}human {\kf36}tooth\N {\kf25}has {\kf23}grown {\kf32}from {\kf25}it,
+Dialogue: 0,0:01:04.63,0:01:06.70,Kara,,0,0,0,,{\kf10}so {\kf10}your {\kf26}final {\kf33}set\N {\kf40}still {\kf16}has {\kf28}no {\kf44}spares
+Dialogue: 0,0:01:06.70,0:01:07.54,Kara,,0,0,0,,{\kf24}waiting {\kf60}underneath.
