@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.82,Kara,,0,0,0,,{\kf14}you {\kf16}are {\kf22}awake\N {\kf40}beside {\kf22}a {\kf20}nest {\kf28}at {\kf20}3
+Dialogue: 0,0:00:01.82,0:00:03.34,Kara,,0,0,0,,{\kf14}in {\kf10}the {\kf28}morning\N{\kf46} {\kf28}because {\kf26}humans
+Dialogue: 0,0:00:03.34,0:00:05.54,Kara,,0,0,0,,{\kf36}lay {\kf26}eggs {\kf32}now{\kf60} {\kf10}your\N {\kf18}baby {\kf38}breathing
+Dialogue: 0,0:00:05.54,0:00:07.04,Kara,,0,0,0,,{\kf46}inside {\kf16}a {\kf26}shell\N {\kf36}through {\kf26}invisible
+Dialogue: 0,0:00:07.04,0:00:09.30,Kara,,0,0,0,,{\kf60}pores{\kf54} {\kf38}parenting\N {\kf42}becomes {\kf32}guard
+Dialogue: 0,0:00:09.30,0:00:11.42,Kara,,0,0,0,,{\kf32}duty{\kf48} {\kf58}pre-hatch\N {\kf20}meals {\kf38}sit {\kf16}inside
+Dialogue: 0,0:00:11.42,0:00:14.54,Kara,,0,0,0,,{\kf56}already{\kf62} {\kf20}yolk {\kf20}for\N {\kf28}fuel{\kf58} {\kf16}white {\kf22}for {\kf30}water
+Dialogue: 0,0:00:14.54,0:00:17.62,Kara,,0,0,0,,{\kf30}plus {\kf32}protein\N{\kf108} {\kf10}minerals {\kf22}for {\kf30}bone{\kf66} {\kf10}a
+Dialogue: 0,0:00:17.62,0:00:19.72,Kara,,0,0,0,,{\kf42}placenta {\kf22}delivers\N {\kf58}instead{\kf60} {\kf28}food
+Dialogue: 0,0:00:20.12,0:00:23.02,Kara,,0,0,0,,{\kf42}oxygen{\kf52} {\kf20}month {\kf30}after\N {\kf38}month{\kf44} {\kf42}funding {\kf22}a
+Dialogue: 0,0:00:23.02,0:00:25.42,Kara,,0,0,0,,{\kf22}growing {\kf36}brain\N {\kf40}before {\kf34}birth{\kf84} {\kf10}an {\kf14}egg
+Dialogue: 0,0:00:25.42,0:00:28.02,Kara,,0,0,0,,{\kf28}runs {\kf24}on {\kf10}a {\kf22}fixed\N {\kf44}budget{\kf46} {\kf32}size {\kf38}is {\kf16}the
+Dialogue: 0,0:00:28.02,0:00:30.44,Kara,,0,0,0,,{\kf26}trap{\kf50} {\kf34}small {\kf34}enough\N {\kf20}for {\kf10}a {\kf38}pelvis {\kf30}means
+Dialogue: 0,0:00:30.44,0:00:32.72,Kara,,0,0,0,,{\kf26}a {\kf14}much {\kf38}smaller\N {\kf44}baby{\kf40} {\kf46}roomy {\kf20}enough
+Dialogue: 0,0:00:32.72,0:00:34.60,Kara,,0,0,0,,{\kf22}for {\kf10}a {\kf18}bigger {\kf36}brain\N {\kf30}means {\kf40}passing {\kf32}that
+Dialogue: 0,0:00:34.60,0:00:36.14,Kara,,0,0,0,,{\kf22}whole {\kf38}nursery\N {\kf36}through {\kf10}a {\kf48}pelvis
+Dialogue: 0,0:00:36.60,0:00:38.24,Kara,,0,0,0,,{\kf42}milk {\kf24}could {\kf18}grow\N {\kf18}that {\kf22}brain {\kf40}later
+Dialogue: 0,0:00:38.24,0:00:40.50,Kara,,0,0,0,,{\kf80}stretching {\kf42}helpless\N {\kf76}babyhood {\kf28}far
+Dialogue: 0,0:00:40.50,0:00:42.72,Kara,,0,0,0,,{\kf42}beyond {\kf36}ours\N{\kf54} {\kf64}incubators {\kf26}guard
+Dialogue: 0,0:00:42.72,0:00:45.32,Kara,,0,0,0,,{\kf36}warmth{\kf68} {\kf24}never\N {\kf50}refill {\kf22}a {\kf34}sealed {\kf26}food
+Dialogue: 0,0:00:45.32,0:00:47.76,Kara,,0,0,0,,{\kf40}budget{\kf44} {\kf24}one {\kf32}crack\N {\kf40}ends {\kf20}it {\kf22}before {\kf22}a
+Dialogue: 0,0:00:47.76,0:00:50.00,Kara,,0,0,0,,{\kf24}first {\kf34}breath\N{\kf50} {\kf58}platypuses {\kf32}live {\kf26}this
+Dialogue: 0,0:00:50.00,0:00:52.28,Kara,,0,0,0,,{\kf34}compromise{\kf82} {\kf30}tiny\N {\kf34}soft {\kf48}parchment
+Dialogue: 0,0:00:52.28,0:00:54.98,Kara,,0,0,0,,{\kf42}eggs{\kf52} {\kf32}helpless\N {\kf62}hatchlings{\kf48} {\kf34}milk
+Dialogue: 0,0:00:54.98,0:00:56.46,Kara,,0,0,0,,{\kf30}through {\kf32}skin\N {\kf34}patches {\kf28}for {\kf24}months
+Dialogue: 0,0:00:56.92,0:00:59.12,Kara,,0,0,0,,{\kf46}humans {\kf30}took {\kf18}the\N {\kf14}other {\kf32}road{\kf52} {\kf28}milk
+Dialogue: 0,0:00:59.12,0:01:01.24,Kara,,0,0,0,,{\kf30}likely {\kf42}came\N {\kf34}first{\kf54} {\kf52}placentas
+Dialogue: 0,0:01:01.24,0:01:01.94,Kara,,0,0,0,,{\kf28}developed\N {\kf42}gradually
+Dialogue: 0,0:01:02.76,0:01:04.88,Kara,,0,0,0,,{\kf48}yolk-making {\kf40}genes\N {\kf38}broke {\kf36}one {\kf22}by {\kf28}one
+Dialogue: 0,0:01:05.22,0:01:08.14,Kara,,0,0,0,,{\kf40}leaving {\kf28}pregnancy\N{\kf76} {\kf22}not {\kf10}a {\kf24}shell{\kf56} {\kf36}carrying
+Dialogue: 0,0:01:08.14,0:01:09.74,Kara,,0,0,0,,{\kf24}the {\kf22}nursery {\kf38}for\N {\kf22}months {\kf34}on {\kf20}end
