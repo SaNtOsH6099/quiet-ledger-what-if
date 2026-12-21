@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kara,DejaVu Sans,80,&H004DD3FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,3,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.41,Kara,,0,0,0,,{\kf10}no {\kf19}bottle\N {\kf32}caps {\kf74}exist.
+Dialogue: 0,0:00:01.69,0:00:02.89,Kara,,0,0,0,,{\kf10}not {\kf28}yet.{\kf49} {\kf34}morning:
+Dialogue: 0,0:00:03.35,0:00:04.33,Kara,,0,0,0,,{\kf10}you {\kf10}wake\N {\kf16}up {\kf62}thirsty,
+Dialogue: 0,0:00:04.68,0:00:06.26,Kara,,0,0,0,,{\kf10}a {\kf14}glass {\kf44}marble\N {\kf36}sealing {\kf32}your {\kf22}soda
+Dialogue: 0,0:00:06.26,0:00:08.10,Kara,,0,0,0,,{\kf56}shut.{\kf42} {\kf10}you\N {\kf11}push {\kf15}it {\kf50}down,
+Dialogue: 0,0:00:08.61,0:00:10.23,Kara,,0,0,0,,{\kf11}fizz {\kf24}rushes {\kf42}past\N {\kf24}your {\kf61}fingers,
+Dialogue: 0,0:00:10.60,0:00:11.91,Kara,,0,0,0,,{\kf10}the {\kf10}marble\N {\kf57}rattles {\kf54}below.
+Dialogue: 0,0:00:12.34,0:00:15.46,Kara,,0,0,0,,{\kf10}in {\kf108}1872,{\kf35} {\kf23}hiram {\kf34}codd\N {\kf28}trapped {\kf26}a {\kf16}marble {\kf32}in
+Dialogue: 0,0:00:15.46,0:00:16.22,Kara,,0,0,0,,{\kf10}a {\kf10}bottle {\kf56}neck,
+Dialogue: 0,0:00:16.77,0:00:18.28,Kara,,0,0,0,,{\kf10}gas {\kf21}held {\kf18}it {\kf16}against\N {\kf22}a {\kf14}rubber {\kf50}washer
+Dialogue: 0,0:00:18.28,0:00:19.77,Kara,,0,0,0,,{\kf64}inside.{\kf43} {\kf42}noon:
+Dialogue: 0,0:00:20.20,0:00:21.80,Kara,,0,0,0,,{\kf10}your {\kf24}drink's {\kf20}rubber\N {\kf30}plug {\kf46}soaked {\kf30}in
+Dialogue: 0,0:00:21.80,0:00:23.92,Kara,,0,0,0,,{\kf22}somebody {\kf44}else's\N {\kf55}soda,{\kf62} {\kf29}hutchinson's
+Dialogue: 0,0:00:23.92,0:00:26.83,Kara,,0,0,0,,{\kf88}1879 {\kf74}wire-loop\N {\kf31}plug {\kf49}sat {\kf49}there,
+Dialogue: 0,0:00:27.23,0:00:28.88,Kara,,0,0,0,,{\kf10}plugs {\kf31}got {\kf26}reused\N {\kf40}on {\kf14}you {\kf44}again.
+Dialogue: 0,0:00:29.32,0:00:32.32,Kara,,0,0,0,,{\kf38}evening:{\kf55} {\kf10}you {\kf10}beg\N {\kf16}for {\kf64}1892 {\kf52}to {\kf55}arrive.
+Dialogue: 0,0:00:32.83,0:00:34.08,Kara,,0,0,0,,{\kf10}on {\kf10}the {\kf24}2nd\N {\kf10}of {\kf71}february,
+Dialogue: 0,0:00:34.53,0:00:35.94,Kara,,0,0,0,,{\kf11}william {\kf40}painter\N {\kf38}patents {\kf33}the {\kf19}crown
+Dialogue: 0,0:00:35.94,0:00:39.43,Kara,,0,0,0,,{\kf66}cork,{\kf35} {\kf10}a {\kf12}steel {\kf57}cap,\N{\kf41} {\kf16}24 {\kf71}crimped {\kf41}teeth,
+Dialogue: 0,0:00:39.98,0:00:41.30,Kara,,0,0,0,,{\kf10}a {\kf16}cork {\kf24}liner {\kf81}inside.
+Dialogue: 0,0:00:41.72,0:00:42.99,Kara,,0,0,0,,{\kf10}cheap {\kf21}enough\N {\kf20}to {\kf21}throw {\kf55}away,
+Dialogue: 0,0:00:43.42,0:00:45.71,Kara,,0,0,0,,{\kf10}a {\kf12}fresh {\kf40}seal {\kf27}for\N {\kf26}every {\kf29}bottle {\kf26}at {\kf59}last.
+Dialogue: 0,0:00:46.12,0:00:47.89,Kara,,0,0,0,,{\kf10}that {\kf14}marble {\kf42}trick\N {\kf38}still {\kf30}lives {\kf18}as {\kf25}goli
+Dialogue: 0,0:00:47.89,0:00:49.07,Kara,,0,0,0,,{\kf36}soda {\kf28}in {\kf54}india,
+Dialogue: 0,0:00:49.42,0:00:50.75,Kara,,0,0,0,,{\kf26}ramune {\kf21}in\N {\kf18}japan {\kf68}today.
+Dialogue: 0,0:00:51.19,0:00:52.76,Kara,,0,0,0,,{\kf27}tonight's {\kf18}cap\N {\kf22}has {\kf31}21 {\kf59}teeth,
+Dialogue: 0,0:00:53.30,0:00:55.23,Kara,,0,0,0,,{\kf10}the {\kf10}odd {\kf26}count\N {\kf46}stops {\kf34}caps {\kf66}jamming
+Dialogue: 0,0:00:55.23,0:00:56.52,Kara,,0,0,0,,{\kf10}in {\kf22}factory\N {\kf44}chutes {\kf28}at {\kf26}speed.
+Dialogue: 0,0:00:56.52,0:00:58.98,Kara,,0,0,0,,{\kf31}painter{\kf62} {\kf17}held\N {\kf42}85 {\kf94}patents,
+Dialogue: 0,0:00:59.39,0:01:01.18,Kara,,0,0,0,,{\kf10}yet {\kf19}one {\kf32}marble\N {\kf46}failing {\kf30}you {\kf23}ran {\kf19}the
+Dialogue: 0,0:01:01.18,0:01:01.59,Kara,,0,0,0,,{\kf41}day.
